@@ -12,4 +12,4 @@ Official dictionary of the Federación Internacional de Léxico en Español ([FI
 Official dictionary of the Federación Internacional de Scrabble en Español (FISE).
 
 - Download: [`fise-2.txt`](fise-2.txt)
-- Source: http://www.redeletras.com/diccionario/
+- Source: https://www.redeletras.com/diccionario/
