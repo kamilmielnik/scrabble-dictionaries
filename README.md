@@ -57,6 +57,8 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 
 Final editions, such as TWL06 or ODS8, are downloaded from a fixed commit of their source. The Catalan, German, Persian, Polish, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
 
+The [Update](.github/workflows/update.yml) workflow runs the script on the first day of every month and opens a pull request if anything changed.
+
 ## Adding a dictionary
 
 1. Save the file as `<language>/<name>.txt`. For a new language, create the directory and add its locale to `scripts/locales.js`.

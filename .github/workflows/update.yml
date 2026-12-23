@@ -1,0 +1,75 @@
+name: Update
+
+on:
+  schedule:
+    - cron: '0 6 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: ${{ github.workflow }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    env:
+      BRANCH: update-dictionaries
+      GH_TOKEN: ${{ github.token }}
+
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version-file: .bun-version
+      - run: bun install --frozen-lockfile
+      - run: bun run update
+
+      - name: Detect changes
+        id: changes
+        run: |
+          git add --all
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git diff --cached --stat
+            echo "found=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      # Pull requests opened with GITHUB_TOKEN do not trigger the Check workflow, so check here.
+      - if: steps.changes.outputs.found == 'true'
+        run: bun run check
+
+      - name: Create or update the pull request
+        if: steps.changes.outputs.found == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch --create "$BRANCH"
+          git commit --message 'Update dictionaries'
+          git push --force origin "$BRANCH"
+
+          {
+            echo 'Result of `bun run update`. `bun run check` passed.'
+            echo
+            echo '```'
+            git show --stat --format= HEAD
+            echo '```'
+          } > "$RUNNER_TEMP/body.md"
+
+          number=$(gh pr list --head "$BRANCH" --base master --state open --json number --jq '.[].number')
+
+          if [ -z "$number" ]; then
+            url=$(gh pr create --base master --head "$BRANCH" --title 'Update dictionaries' --body-file "$RUNNER_TEMP/body.md")
+            number=${url##*/}
+          else
+            gh api --silent --method PATCH "repos/$GITHUB_REPOSITORY/pulls/$number" --field "body=@$RUNNER_TEMP/body.md"
+          fi
+
+          gh api --silent "repos/$GITHUB_REPOSITORY/pulls/$number/requested_reviewers" --raw-field 'reviewers[]=kamilmielnik'
