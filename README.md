@@ -23,8 +23,8 @@
 | Language | Dictionary | File | Words | Source |
 | --- | --- | --- | ---: | --- |
 | [Catalan](catalan) | DISC | [`disc.txt`](catalan/disc.txt) | 645,491 | [jmontane/disc](https://github.com/jmontane/disc) |
-| [English](english) | NASPA Word List (TWL06) | [`twl06.txt`](english/twl06.txt) | 178,691 | [wordgamedictionary.com](https://www.wordgamedictionary.com/twl06/download/twl06.txt) |
-| [English](english) | Collins Scrabble Words (SOWPODS) | [`sowpods.txt`](english/sowpods.txt) | 267,752 | [wordgamedictionary.com](https://www.wordgamedictionary.com/sowpods/download/sowpods.txt) |
+| [English](english) | NASPA Word List (TWL06) | [`twl06.txt`](english/twl06.txt) | 178,691 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
+| [English](english) | Collins Scrabble Words (SOWPODS) | [`sowpods.txt`](english/sowpods.txt) | 267,752 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
 | [French](french) | ODS8 | [`ods8.txt`](french/ods8.txt) | 411,430 | [Thecoolsim/French-Scrabble-ODS8](https://github.com/Thecoolsim/French-Scrabble-ODS8) |
 | [German](german) | German wordlist used by Tanglet | [`german.txt`](german/german.txt) | 675,767 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
