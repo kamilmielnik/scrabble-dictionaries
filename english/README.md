@@ -13,3 +13,10 @@
 
 - Download: [`sowpods.txt`](sowpods.txt)
 - Source: https://github.com/kord/scrabble-lookup/blob/f19fc4766ab630fcb3fbbf6200bcf46aa057b21b/data/sowpods.txt
+
+## Collins Scrabble Words 2024
+
+2024 edition of Collins Scrabble Words (CSW24).
+
+- Download: [`csw24.txt`](csw24.txt)
+- Source: https://github.com/kord/scrabble-lookup/blob/f19fc4766ab630fcb3fbbf6200bcf46aa057b21b/data/CSW22.txt with the [CSW24 changes](https://github.com/kord/scrabble-lookup/tree/f19fc4766ab630fcb3fbbf6200bcf46aa057b21b/data/csw-diffs) applied
