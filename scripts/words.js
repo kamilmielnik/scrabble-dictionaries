@@ -5,9 +5,11 @@ module.exports = {
   extractWords,
 };
 
-function extractWords(file, locale) {
+function extractWords(file, locale, isWantedWord = isWord) {
   const lines = file.split(/\r?\n/g);
-  const words = new Set(lines.map((line) => line.trim().toLocaleLowerCase(locale).normalize('NFC')).filter(isWord));
+  const words = new Set(
+    lines.map((line) => line.trim().toLocaleLowerCase(locale).normalize('NFC')).filter(isWantedWord),
+  );
 
   return Array.from(words).sort(compareWords(locale));
 }

@@ -8,27 +8,44 @@ const unzipper = require('unzipper');
 const locales = require('./locales');
 const { extractWords } = require('./words');
 
+const ROOT = path.join(__dirname, '..');
+
 module.exports = {
+  getText,
+  saveDictionary,
   updateDictionary,
   updateTextDictionary,
 };
 
 async function updateDictionary({ language, filename, url, encoding, isWantedEntry }) {
-  console.log(`Downloading ${url}`);
   const files = await downloadZipEntries(url, isWantedEntry, encoding);
-  saveDictionary(language, filename, files.join('\n'));
+  saveDictionary({ language, filename, file: files.join('\n') });
 }
 
-async function updateTextDictionary({ language, filename, url, getWord }) {
-  console.log(`Downloading ${url}`);
-  const file = await text(await get(url));
-  saveDictionary(language, filename, file.split('\n').map(getWord).join('\n'));
+async function updateTextDictionary({ language, filename, url, getWord = (line) => line, isWantedWord }) {
+  const file = await getText(url);
+  saveDictionary({ language, filename, file: file.split('\n').map(getWord).join('\n'), isWantedWord });
 }
 
-function saveDictionary(language, filename, file) {
-  const words = extractWords(file, locales[language]);
-  fs.writeFileSync(path.join(__dirname, '..', language, filename), words.join('\n'));
+function saveDictionary({ language, filename, file, isWantedWord }) {
+  const words = extractWords(file, locales[language], isWantedWord);
+  fs.writeFileSync(path.join(ROOT, language, filename), words.join('\n'));
+  updateWordCount(`${language}/${filename}`, words.length);
   console.log(`Saved ${words.length} words to ${language}/${filename}`);
+}
+
+function updateWordCount(dictionary, count) {
+  const readmePath = path.join(ROOT, 'README.md');
+  const readme = fs.readFileSync(readmePath, 'utf8');
+  const lines = readme.split('\n').map((line) => {
+    return line.includes(`](${dictionary})`) ? line.replace(/\| [\d,]+ \|/, `| ${count.toLocaleString('en')} |`) : line;
+  });
+
+  fs.writeFileSync(readmePath, lines.join('\n'));
+}
+
+async function getText(url) {
+  return text(await get(url));
 }
 
 async function downloadZipEntries(url, isWantedEntry, encoding = 'utf8') {
@@ -49,6 +66,8 @@ async function downloadFile(url, filename) {
 }
 
 function get(url) {
+  console.log(`Downloading ${url}`);
+
   return new Promise((resolve, reject) => {
     https
       .get(url, (response) => {
