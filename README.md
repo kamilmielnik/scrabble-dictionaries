@@ -28,7 +28,7 @@
 | [French](french) | ODS8 | [`ods8.txt`](french/ods8.txt) | 411,430 | [Thecoolsim/French-Scrabble-ODS8](https://github.com/Thecoolsim/French-Scrabble-ODS8) |
 | [German](german) | German wordlist used by Tanglet | [`german.txt`](german/german.txt) | 675,767 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
-| [Polish](polish) | SJP.PL | [`sjp.txt`](polish/sjp.txt) | 3,229,856 | [sjp.pl](https://sjp.pl/sl/growy/) |
+| [Polish](polish) | SJP.PL | [`sjp.txt`](polish/sjp.txt) | 3,266,731 | [sjp.pl](https://sjp.pl/sl/growy/) |
 | [Romanian](romanian) | LOC 6.0 | [`loc-6.0.txt`](romanian/loc-6.0.txt) | 706,463 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | [Romanian](romanian) | LOC 5.0 | [`loc-5.0.txt`](romanian/loc-5.0.txt) | 679,683 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | [Romanian](romanian) | LOC 4.1 | [`loc-4.1.txt`](romanian/loc-4.1.txt) | 640,503 | [dexonline.ro](https://dexonline.ro/scrabble) |
@@ -51,7 +51,7 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 
 ## Updating
 
-`bun run update` downloads the Catalan, Romanian and Spanish FISE dictionaries from their sources and normalizes them. The remaining dictionaries were obtained manually; their sources are listed in the language READMEs.
+`bun run update` downloads the Catalan, Polish, Romanian and Spanish FISE dictionaries from their sources and normalizes them. The remaining dictionaries were obtained manually; their sources are listed in the language READMEs.
 
 ## Adding a dictionary
 
