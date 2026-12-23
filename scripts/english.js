@@ -1,4 +1,4 @@
-const { getText, saveDictionary } = require('./lib');
+const { getText, saveDictionary, updateTextDictionary } = require('./lib');
 
 const SOURCE_URL =
   'https://raw.githubusercontent.com/kord/scrabble-lookup/f19fc4766ab630fcb3fbbf6200bcf46aa057b21b/data';
@@ -6,6 +6,8 @@ const SOURCE_URL =
 module.exports = updateEnglish;
 
 async function updateEnglish() {
+  await updateTextDictionary({ language: 'english', filename: 'twl06.txt', url: `${SOURCE_URL}/twl06.txt` });
+  await updateTextDictionary({ language: 'english', filename: 'sowpods.txt', url: `${SOURCE_URL}/sowpods.txt` });
   await updateCsw24();
 }
 

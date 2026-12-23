@@ -9,7 +9,7 @@ Word list meant to be as close as possible to the dictionary used by the Kelimel
 
 ## Türk Dil Kurumu
 
-Word list based on the dictionary of the [Turkish Language Association](https://en.wikipedia.org/wiki/Turkish_Language_Association) (Türk Dil Kurumu, TDK). It was not obtained from TDK directly, but from the [kkrypt0nn/wordlists](https://github.com/kkrypt0nn/wordlists) repository.
+Word list based on the dictionary of the [Turkish Language Association](https://en.wikipedia.org/wiki/Turkish_Language_Association) (Türk Dil Kurumu, TDK). It was not obtained from TDK directly, but from the [kkrypt0nn/wordlists](https://github.com/kkrypt0nn/wordlists) repository. It is extended with the [first Turkish list of this repository](https://github.com/kamilmielnik/scrabble-dictionaries/blob/bbc183b5a3fb9f5d522080301a48c7b136d5efa2/turkish/turkish.txt), which adds over 16,000 words.
 
 It contains all Turkish words, including entries that usually are not allowed in word games:
 
