@@ -7,14 +7,15 @@ const TLA_URL =
 const EXTRA_WORDS_URL =
   'https://raw.githubusercontent.com/kamilmielnik/scrabble-dictionaries/bbc183b5a3fb9f5d522080301a48c7b136d5efa2/turkish/turkish.txt';
 
-module.exports = updateTurkish;
+module.exports = {
+  'turkish/tla.txt': updateTla,
+};
 
-async function updateTurkish() {
+async function updateTla(dictionary) {
   const files = [await getText(TLA_URL), await getText(EXTRA_WORDS_URL)];
 
   saveDictionary({
-    language: 'turkish',
-    filename: 'tla.txt',
+    dictionary,
     // The source writes some dotted "i"s as "i" followed by a combining dot above.
     file: files.join('\n').replaceAll('i\u0307', 'i'),
     // Words with an apostrophe are kept on purpose.

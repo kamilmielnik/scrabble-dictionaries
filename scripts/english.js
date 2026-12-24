@@ -8,32 +8,32 @@ const SOURCE_URL =
 
 const WOW24_URL = 'https://wordgameplayers.org/wp-content/uploads/2024/03/FINAL-WOW24-Full-Alphabetical.txt';
 
-module.exports = updateEnglish;
-
-async function updateEnglish() {
-  await updateTextDictionary({ language: 'english', filename: 'twl06.txt', url: `${SOURCE_URL}/twl06.txt` });
-  await updateTextDictionary({ language: 'english', filename: 'sowpods.txt', url: `${SOURCE_URL}/sowpods.txt` });
-  await updateTextDictionary({ language: 'english', filename: 'csw22.txt', url: `${SOURCE_URL}/CSW22.txt` });
-  await updateCsw24();
-  await updateTextDictionary({ language: 'english', filename: 'wow24.txt', url: WOW24_URL });
-
-  await updateTextDictionary({
-    language: 'english',
-    filename: 'nwl2023.txt',
-    url: NWL2023_URL,
-    // Every word is followed by its definition.
-    getWord: (line) => line.split(' ')[0],
-  });
-}
+module.exports = {
+  'english/csw22.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/CSW22.txt` }),
+  'english/csw24.txt': updateCsw24,
+  'english/nwl2023.txt': updateNwl2023,
+  'english/sowpods.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/sowpods.txt` }),
+  'english/twl06.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/twl06.txt` }),
+  'english/wow24.txt': (dictionary) => updateTextDictionary({ dictionary, url: WOW24_URL }),
+};
 
 // The source has the complete CSW22 and the changes made to it in CSW24.
-async function updateCsw24() {
+async function updateCsw24(dictionary) {
   const csw22 = await getLines(`${SOURCE_URL}/CSW22.txt`);
   const added = await getLines(`${SOURCE_URL}/csw-diffs/csw24.added.txt`);
   const removed = new Set(await getLines(`${SOURCE_URL}/csw-diffs/csw24.removed.txt`));
   const words = [...csw22, ...added].filter((word) => !removed.has(word));
 
-  saveDictionary({ language: 'english', filename: 'csw24.txt', file: words.join('\n') });
+  saveDictionary({ dictionary, file: words.join('\n') });
+}
+
+async function updateNwl2023(dictionary) {
+  await updateTextDictionary({
+    dictionary,
+    url: NWL2023_URL,
+    // Every word is followed by its definition.
+    getWord: (line) => line.split(' ')[0],
+  });
 }
 
 async function getLines(url) {

@@ -5,14 +5,15 @@ const { getText, updateDictionary } = require('./lib');
 const DOWNLOAD_PAGE_URL = 'https://sjp.pl/sl/growy/';
 const README_PATH = path.join(__dirname, '..', 'polish', 'README.md');
 
-module.exports = updatePolish;
+module.exports = {
+  'polish/sjp.txt': updateSjp,
+};
 
-async function updatePolish() {
+async function updateSjp(dictionary) {
   const { date, url } = await findRelease();
 
   await updateDictionary({
-    language: 'polish',
-    filename: 'sjp.txt',
+    dictionary,
     url,
     isWantedEntry: (entry) => entry.path === 'slowa.txt',
   });

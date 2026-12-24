@@ -8,19 +8,36 @@ const romanian = require('./romanian');
 const spanish = require('./spanish');
 const turkish = require('./turkish');
 
-run().catch((error) => {
-  console.error(error);
-  process.exitCode = 1;
-});
+const dictionaries = {
+  ...catalan,
+  ...english,
+  ...french,
+  ...german,
+  ...persian,
+  ...polish,
+  ...romanian,
+  ...spanish,
+  ...turkish,
+};
 
+run();
+
+// A dictionary that cannot be updated does not prevent the other ones from being updated.
 async function run() {
-  await catalan();
-  await english();
-  await french();
-  await german();
-  await persian();
-  await polish();
-  await romanian();
-  await spanish();
-  await turkish();
+  const failures = [];
+
+  for (const [dictionary, update] of Object.entries(dictionaries)) {
+    try {
+      await update(dictionary);
+    } catch (error) {
+      console.error(error);
+      failures.push(`FAIL  ${dictionary}: ${error.message}`);
+    }
+  }
+
+  if (failures.length > 0) {
+    console.log(`\nCannot update ${failures.length} of ${Object.keys(dictionaries).length} dictionaries:`);
+    console.log(failures.join('\n'));
+    process.exitCode = 1;
+  }
 }

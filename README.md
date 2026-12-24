@@ -71,7 +71,7 @@ The [Update](.github/workflows/update.yml) workflow runs the script on the first
 
 1. For a new language, create the `<language>` directory and add its locale to `scripts/locales.js`.
 2. Add the dictionary to the table above, with `0` as its word count.
-3. If the dictionary can be downloaded, add it to `scripts/<language>.js`. For a new language, also call that script in `scripts/update.js`. Then run `bun run update`, which saves the dictionary in the format above and fills in its word count.
+3. If the dictionary can be downloaded, add it to `scripts/<language>.js`. For a new language, also add that script to `scripts/update.js`. Then run `bun run update`, which saves the dictionary in the format above and fills in its word count.
 4. Otherwise, save it as `<language>/<name>.txt` and normalize it to the format above: lowercase, deduplicate and sort it the way `scripts/words.js` does. Then fill in its word count in the table.
 5. Describe the dictionary in `<language>/README.md`: what it is, where it came from and which edition or date it corresponds to.
 6. Run `bun run check`.

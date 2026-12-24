@@ -1,11 +1,12 @@
 const { updateTextDictionary } = require('./lib');
 
-module.exports = updateGerman;
+module.exports = {
+  'german/german.txt': updateGerman,
+};
 
-async function updateGerman() {
+async function updateGerman(dictionary) {
   await updateTextDictionary({
-    language: 'german',
-    filename: 'german.txt',
+    dictionary,
     url: 'https://raw.githubusercontent.com/hippler/german-wordlist/master/words.txt',
   });
 }

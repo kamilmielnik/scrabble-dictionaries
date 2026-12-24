@@ -20,31 +20,32 @@ module.exports = {
   updateTextDictionary,
 };
 
-async function updateDictionary({ language, filename, url, encoding, isWantedEntry }) {
+async function updateDictionary({ dictionary, url, encoding, isWantedEntry }) {
   const files = await downloadZipEntries(url, isWantedEntry, encoding);
-  saveDictionary({ language, filename, file: files.join('\n') });
+  saveDictionary({ dictionary, file: files.join('\n') });
 }
 
-async function updateTextDictionary({ language, filename, url, getWord = (line) => line, isWantedWord }) {
+async function updateTextDictionary({ dictionary, url, getWord = (line) => line, isWantedWord }) {
   const file = await getText(url);
-  saveDictionary({ language, filename, file: file.split('\n').map(getWord).join('\n'), isWantedWord });
+  saveDictionary({ dictionary, file: file.split('\n').map(getWord).join('\n'), isWantedWord });
 }
 
-function saveDictionary({ language, filename, file, isWantedWord }) {
+function saveDictionary({ dictionary, file, isWantedWord }) {
+  const language = path.dirname(dictionary);
   const words = extractWords(file, locales[language], isWantedWord);
-  const filePath = path.join(ROOT, language, filename);
-  assertWordCount(filePath, words.length);
-  fs.writeFileSync(filePath, words.join('\n'));
-  updateWordCount(`${language}/${filename}`, words.length);
-  console.log(`Saved ${words.length} words to ${language}/${filename}`);
+  assertWordCount(dictionary, words.length);
+  fs.writeFileSync(path.join(ROOT, dictionary), words.join('\n'));
+  updateWordCount(dictionary, words.length);
+  console.log(`Saved ${words.length} words to ${dictionary}`);
 }
 
 // Protects dictionaries from being overwritten when a source is broken, e.g. empty or replaced with an error page.
-function assertWordCount(filePath, count) {
+function assertWordCount(dictionary, count) {
+  const filePath = path.join(ROOT, dictionary);
   const previousCount = fs.existsSync(filePath) ? fs.readFileSync(filePath, 'utf8').split('\n').length : 0;
 
   if (count === 0 || count < previousCount * (1 - MAX_WORD_COUNT_DROP)) {
-    throw new Error(`Refusing to save ${filePath}: word count would change from ${previousCount} to ${count}`);
+    throw new Error(`Refusing to save: word count would change from ${previousCount} to ${count}`);
   }
 }
 

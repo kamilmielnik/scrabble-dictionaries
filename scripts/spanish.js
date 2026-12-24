@@ -5,34 +5,39 @@ const FILE_SOURCE_URL =
 
 const DIGRAPHS = { Ç: 'CH', K: 'LL', W: 'RR' };
 
-module.exports = updateSpanish;
+module.exports = {
+  'spanish/file-2017.txt': updateFile2017,
+  'spanish/file-2027-rc1.txt': updateFile2027,
+  'spanish/fise-2.txt': updateFise2,
+};
 
-async function updateSpanish() {
+async function updateFile2017(dictionary) {
   await updateTextDictionary({
-    language: 'spanish',
-    filename: 'file-2017.txt',
+    dictionary,
     url: `${FILE_SOURCE_URL}/spanish_words_normalized.txt`,
     getWord: expandDigraphs,
-  });
-
-  await updateTextDictionary({
-    language: 'spanish',
-    filename: 'file-2027-rc1.txt',
-    url: `${FILE_SOURCE_URL}/scripts/lexicon/FILE2027-RC1.txt`,
-    // The source writes digraphs in brackets, e.g. "CABA[LL]O".
-    getWord: (line) => line.replace(/[[\]]/g, ''),
-  });
-
-  await updateDictionary({
-    language: 'spanish',
-    filename: 'fise-2.txt',
-    url: 'https://www.redeletras.com/diccionario/',
-    encoding: 'latin1',
-    isWantedEntry: (entry) => entry.path.endsWith('.txt'),
   });
 }
 
 // The source writes each digraph as a single letter that is not used in the Spanish edition of the game.
 function expandDigraphs(line) {
   return line.replace(/[ÇKW]/g, (letter) => DIGRAPHS[letter]);
+}
+
+async function updateFile2027(dictionary) {
+  await updateTextDictionary({
+    dictionary,
+    url: `${FILE_SOURCE_URL}/scripts/lexicon/FILE2027-RC1.txt`,
+    // The source writes digraphs in brackets, e.g. "CABA[LL]O".
+    getWord: (line) => line.replace(/[[\]]/g, ''),
+  });
+}
+
+async function updateFise2(dictionary) {
+  await updateDictionary({
+    dictionary,
+    url: 'https://www.redeletras.com/diccionario/',
+    encoding: 'latin1',
+    isWantedEntry: (entry) => entry.path.endsWith('.txt'),
+  });
 }
