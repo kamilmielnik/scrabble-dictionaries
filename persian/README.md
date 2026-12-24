@@ -6,7 +6,7 @@ Headword list of the Moein Persian-to-Persian dictionary, taken from the [Mansou
 
 It is a general dictionary index rather than a curated word-game list. It contains:
 
-- multi-word expressions, such as `آب انبار`
+- multi-word expressions separated with spaces, such as `آب انبار`
 - dotted abbreviations, such as `آی. سی`
 - single-letter entries
 - a small number of entries with Arabic diacritics (tashkil)

@@ -49,8 +49,12 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 - words are lowercase and [NFC](https://unicode.org/reports/tr15/)-normalized
 - words are sorted alphabetically according to the collation rules of their language ([`Intl.Collator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Collator))
 - no duplicates, no empty lines, no surrounding whitespace, no byte order mark
+- words consist of letters only, except for:
+  - `l·l` (ela geminada) in Catalan
+  - spaces, dots and diacritics in [Persian](persian), which has multi-word expressions and abbreviations
+  - apostrophes in the [Turkish](turkish) `tla.txt`, which has inflected proper nouns
 
-`bun run check` validates every dictionary against these rules. It also checks that the table above has the correct word counts.
+`bun run check` validates every dictionary against these rules, except for the last one. It also checks that the table above has the correct word counts.
 
 ## Updating
 
