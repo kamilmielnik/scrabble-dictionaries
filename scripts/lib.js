@@ -11,6 +11,7 @@ const { extractWords } = require('./words');
 
 const ROOT = path.join(__dirname, '..');
 const MAX_WORD_COUNT_DROP = 0.95;
+const DOWNLOAD_TIMEOUT = 60_000;
 
 module.exports = {
   getText,
@@ -48,7 +49,7 @@ function assertWordCount(filePath, count) {
 }
 
 async function getText(url) {
-  return text(await get(url));
+  return download(url, text);
 }
 
 async function downloadZipEntries(url, isWantedEntry, encoding = 'utf8') {
@@ -64,25 +65,34 @@ async function downloadZipEntries(url, isWantedEntry, encoding = 'utf8') {
 }
 
 async function downloadFile(url, filename) {
-  const response = await get(url);
-  await pipeline(response, fs.createWriteStream(filename));
+  await download(url, (response) => pipeline(response, fs.createWriteStream(filename)));
 }
 
-function get(url) {
+async function download(url, readResponse) {
   console.log(`Downloading ${url}`);
+  const signal = AbortSignal.timeout(DOWNLOAD_TIMEOUT);
 
+  try {
+    return await readResponse(await get(url, signal));
+  } catch (error) {
+    const reason = signal.aborted ? `timed out after ${DOWNLOAD_TIMEOUT / 1000} seconds` : error.message;
+    throw new Error(`Cannot download ${url}: ${reason}`, { cause: error });
+  }
+}
+
+function get(url, signal) {
   return new Promise((resolve, reject) => {
     https
-      .get(url, (response) => {
+      .get(url, { signal }, (response) => {
         if (typeof response.statusCode === 'undefined' || response.statusCode >= 400) {
           response.resume();
-          reject(new Error(`Cannot download ${url}: HTTP ${response.statusCode}`));
+          reject(new Error(`HTTP ${response.statusCode}`));
           return;
         }
 
         if (new URL(response.responseUrl).protocol !== 'https:') {
           response.resume();
-          reject(new Error(`Refusing insecure redirect from ${url} to ${response.responseUrl}`));
+          reject(new Error(`refusing insecure redirect to ${response.responseUrl}`));
           return;
         }
 
