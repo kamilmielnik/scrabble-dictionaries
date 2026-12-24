@@ -24,38 +24,38 @@
 | --- | --- | --- | ---: | --- |
 | [Catalan](catalan) | DISC | [`disc.txt`](catalan/disc.txt) | 645,491 | [jmontane/disc](https://github.com/jmontane/disc) |
 | [Dutch](dutch) | OpenTaal | [`opentaal.txt`](dutch/opentaal.txt) | 349,316 | [OpenTaal/opentaal-wordlist](https://github.com/OpenTaal/opentaal-wordlist) |
-| [English](english) | NASPA Word List 2023 (NWL2023) | [`nwl2023.txt`](english/nwl2023.txt) | 196,601 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
-| [English](english) | WGPO Official Words 2024 (WOW24) | [`wow24.txt`](english/wow24.txt) | 195,383 | [wordgameplayers.org](https://wordgameplayers.org/wgpo-official-words/) |
-| [English](english) | Tournament Word List 2006 (TWL06) | [`twl06.txt`](english/twl06.txt) | 178,691 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
-| [English](english) | Collins Scrabble Words (SOWPODS) | [`sowpods.txt`](english/sowpods.txt) | 267,752 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
-| [English](english) | Collins Scrabble Words 2012 (CSW12) | [`csw12.txt`](english/csw12.txt) | 270,163 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
-| [English](english) | Collins Scrabble Words 2015 (CSW15) | [`csw15.txt`](english/csw15.txt) | 276,663 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
-| [English](english) | Collins Scrabble Words 2019 (CSW19) | [`csw19.txt`](english/csw19.txt) | 279,496 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
-| [English](english) | Collins Scrabble Words 2022 (CSW22) | [`csw22.txt`](english/csw22.txt) | 279,077 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
 | [English](english) | Collins Scrabble Words 2024 (CSW24) | [`csw24.txt`](english/csw24.txt) | 280,887 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
-| [English](english) | ENABLE | [`enable.txt`](english/enable.txt) | 172,823 | [dolph/dictionary](https://github.com/dolph/dictionary) |
-| [English](english) | ENABLE2K | [`enable2k.txt`](english/enable2k.txt) | 173,528 | [danvk/hybrid-boggle](https://github.com/danvk/hybrid-boggle) |
-| [English](english) | Words With Friends 5.90 | [`words-with-friends.txt`](english/words-with-friends.txt) | 173,098 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
-| [English](english) | YAWL | [`yawl.txt`](english/yawl.txt) | 264,097 | [elasticdog/yawl](https://github.com/elasticdog/yawl) |
+| | Collins Scrabble Words 2022 (CSW22) | [`csw22.txt`](english/csw22.txt) | 279,077 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
+| | Collins Scrabble Words 2019 (CSW19) | [`csw19.txt`](english/csw19.txt) | 279,496 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | Collins Scrabble Words 2015 (CSW15) | [`csw15.txt`](english/csw15.txt) | 276,663 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | Collins Scrabble Words 2012 (CSW12) | [`csw12.txt`](english/csw12.txt) | 270,163 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | Collins Scrabble Words (SOWPODS) | [`sowpods.txt`](english/sowpods.txt) | 267,752 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
+| | NASPA Word List 2023 (NWL2023) | [`nwl2023.txt`](english/nwl2023.txt) | 196,601 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | Tournament Word List 2006 (TWL06) | [`twl06.txt`](english/twl06.txt) | 178,691 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
+| | WGPO Official Words 2024 (WOW24) | [`wow24.txt`](english/wow24.txt) | 195,383 | [wordgameplayers.org](https://wordgameplayers.org/wgpo-official-words/) |
+| | Words With Friends 5.90 | [`words-with-friends.txt`](english/words-with-friends.txt) | 173,098 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | ENABLE2K | [`enable2k.txt`](english/enable2k.txt) | 173,528 | [danvk/hybrid-boggle](https://github.com/danvk/hybrid-boggle) |
+| | ENABLE | [`enable.txt`](english/enable.txt) | 172,823 | [dolph/dictionary](https://github.com/dolph/dictionary) |
+| | YAWL | [`yawl.txt`](english/yawl.txt) | 264,097 | [elasticdog/yawl](https://github.com/elasticdog/yawl) |
 | [French](french) | ODS9 | [`ods9.txt`](french/ods9.txt) | 416,349 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
-| [French](french) | ODS8 | [`ods8.txt`](french/ods8.txt) | 411,430 | [Thecoolsim/French-Scrabble-ODS8](https://github.com/Thecoolsim/French-Scrabble-ODS8) |
-| [French](french) | ODS7 | [`ods7.txt`](french/ods7.txt) | 393,672 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
-| [French](french) | ODS6 | [`ods6.txt`](french/ods6.txt) | 386,266 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
-| [French](french) | ODS5 | [`ods5.txt`](french/ods5.txt) | 378,989 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
-| [French](french) | ODS4 | [`ods4.txt`](french/ods4.txt) | 369,085 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | ODS8 | [`ods8.txt`](french/ods8.txt) | 411,430 | [Thecoolsim/French-Scrabble-ODS8](https://github.com/Thecoolsim/French-Scrabble-ODS8) |
+| | ODS7 | [`ods7.txt`](french/ods7.txt) | 393,672 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
+| | ODS6 | [`ods6.txt`](french/ods6.txt) | 386,266 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
+| | ODS5 | [`ods5.txt`](french/ods5.txt) | 378,989 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | ODS4 | [`ods4.txt`](french/ods4.txt) | 369,085 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [German](german) | German wordlist used by Tanglet | [`german.txt`](german/german.txt) | 675,767 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
 | [Italian](italian) | ZINGA | [`zinga.txt`](italian/zinga.txt) | 661,563 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | [Polish](polish) | SJP.PL | [`sjp.txt`](polish/sjp.txt) | 3,266,731 | [sjp.pl](https://sjp.pl/sl/growy/) |
 | [Romanian](romanian) | LOC 6.0 | [`loc-6.0.txt`](romanian/loc-6.0.txt) | 706,463 | [dexonline.ro](https://dexonline.ro/scrabble) |
-| [Romanian](romanian) | LOC 5.0 | [`loc-5.0.txt`](romanian/loc-5.0.txt) | 679,683 | [dexonline.ro](https://dexonline.ro/scrabble) |
-| [Romanian](romanian) | LOC 4.1 | [`loc-4.1.txt`](romanian/loc-4.1.txt) | 640,503 | [dexonline.ro](https://dexonline.ro/scrabble) |
-| [Romanian](romanian) | LOC 4.0 | [`loc-4.0.txt`](romanian/loc-4.0.txt) | 640,622 | [dexonline.ro](https://dexonline.ro/scrabble) |
+| | LOC 5.0 | [`loc-5.0.txt`](romanian/loc-5.0.txt) | 679,683 | [dexonline.ro](https://dexonline.ro/scrabble) |
+| | LOC 4.1 | [`loc-4.1.txt`](romanian/loc-4.1.txt) | 640,503 | [dexonline.ro](https://dexonline.ro/scrabble) |
+| | LOC 4.0 | [`loc-4.0.txt`](romanian/loc-4.0.txt) | 640,622 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | [Spanish](spanish) | Lexicón FILE 2027 RC1 | [`file-2027-rc1.txt`](spanish/file-2027-rc1.txt) | 650,054 | [falquiboy/scrabble-words-validator](https://github.com/falquiboy/scrabble-words-validator) |
-| [Spanish](spanish) | Lexicón FILE 2017 | [`file-2017.txt`](spanish/file-2017.txt) | 639,293 | [falquiboy/scrabble-words-validator](https://github.com/falquiboy/scrabble-words-validator) |
-| [Spanish](spanish) | Lexicón FISE-2 2009 | [`fise-2.txt`](spanish/fise-2.txt) | 636,599 | [redeletras.com](https://www.redeletras.com/diccionario/) |
+| | Lexicón FILE 2017 | [`file-2017.txt`](spanish/file-2017.txt) | 639,293 | [falquiboy/scrabble-words-validator](https://github.com/falquiboy/scrabble-words-validator) |
+| | Lexicón FISE-2 2009 | [`fise-2.txt`](spanish/fise-2.txt) | 636,599 | [redeletras.com](https://www.redeletras.com/diccionario/) |
 | [Turkish](turkish) | Kelimelik | [`kelimelik.txt`](turkish/kelimelik.txt) | 64,374 | email |
-| [Turkish](turkish) | Türk Dil Kurumu | [`tla.txt`](turkish/tla.txt) | 384,646 | [kkrypt0nn/wordlists](https://github.com/kkrypt0nn/wordlists) |
+| | Türk Dil Kurumu | [`tla.txt`](turkish/tla.txt) | 384,646 | [kkrypt0nn/wordlists](https://github.com/kkrypt0nn/wordlists) |
 
 ## Format
 
@@ -83,7 +83,7 @@ The [Update](.github/workflows/update.yml) workflow runs the script on the first
 ## Adding a dictionary
 
 1. For a new language, create the `<language>` directory and add its locale to `scripts/locales.js`.
-2. Add the dictionary to the table above, with `0` as its word count.
+2. Add the dictionary to the table above, with `0` as its word count. Only the first dictionary of a language has the language column filled in.
 3. If the dictionary can be downloaded, add it to `scripts/<language>.js`. For a new language, also add that script to `scripts/update.js`. Then run `bun run update`, which saves the dictionary in the format above and fills in its word count.
 4. Otherwise, save it as `<language>/<name>.txt` and normalize it to the format above: lowercase, deduplicate and sort it the way `scripts/words.js` does. Then fill in its word count in the table.
 5. Describe the dictionary in `<language>/README.md`: what it is, where it came from and which edition or date it corresponds to.
