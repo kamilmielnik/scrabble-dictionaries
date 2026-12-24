@@ -20,3 +20,10 @@ List of all words of ODS7 (L'Officiel du jeu Scrabble 7), in effect from 1 Janua
 
 - Download: [`ods7.txt`](ods7.txt)
 - Source: https://github.com/xavave/Sharp-Scrabble-Solver/blob/5ec94d67d599abbd5d5a71defef03c790b875dbf/DawgBuilder/ODS7.txt
+
+## ODS6
+
+List of all words of ODS6 (L'Officiel du jeu Scrabble 6), in effect from 1 January 2012 to 31 December 2015.
+
+- Download: [`ods6.txt`](ods6.txt)
+- Source: https://github.com/xavave/Sharp-Scrabble-Solver/blob/5ec94d67d599abbd5d5a71defef03c790b875dbf/Dawg/Resources/dico_dawgODS6.txt
