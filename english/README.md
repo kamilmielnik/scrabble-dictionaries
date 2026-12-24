@@ -87,3 +87,10 @@ Dictionary of the [Words With Friends](https://en.wikipedia.org/wiki/Words_with_
 
 - Download: [`words-with-friends.txt`](words-with-friends.txt)
 - Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/WWF.txt
+
+## YAWL
+
+Yet Another Word List by Mendel Cooper, version 0.3.2 from 2008, in the public domain. It combines ENABLE with British words.
+
+- Download: [`yawl.txt`](yawl.txt)
+- Source: https://github.com/elasticdog/yawl/blob/86875d75eec0cb6a4e098247151a8a25266e2266/yawl-0.3.2.03/word.list

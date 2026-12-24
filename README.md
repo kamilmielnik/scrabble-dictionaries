@@ -35,6 +35,7 @@
 | [English](english) | ENABLE | [`enable.txt`](english/enable.txt) | 172,820 | [norvig.com](https://norvig.com/ngrams/) |
 | [English](english) | ENABLE2K | [`enable2k.txt`](english/enable2k.txt) | 173,528 | [danvk/hybrid-boggle](https://github.com/danvk/hybrid-boggle) |
 | [English](english) | Words With Friends 5.90 | [`words-with-friends.txt`](english/words-with-friends.txt) | 173,098 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| [English](english) | YAWL | [`yawl.txt`](english/yawl.txt) | 264,097 | [elasticdog/yawl](https://github.com/elasticdog/yawl) |
 | [French](french) | ODS9 | [`ods9.txt`](french/ods9.txt) | 416,349 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
 | [French](french) | ODS8 | [`ods8.txt`](french/ods8.txt) | 411,430 | [Thecoolsim/French-Scrabble-ODS8](https://github.com/Thecoolsim/French-Scrabble-ODS8) |
 | [German](german) | German wordlist used by Tanglet | [`german.txt`](german/german.txt) | 675,767 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |

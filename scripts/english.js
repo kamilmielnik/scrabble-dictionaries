@@ -11,6 +11,9 @@ const SOURCE_URL =
 const SCRABBLEWORDS_URL =
   'https://raw.githubusercontent.com/scrabblewords/scrabblewords/1170d075c02cb534aa0874c8edb246fc7343da58/words';
 
+const YAWL_URL =
+  'https://raw.githubusercontent.com/elasticdog/yawl/86875d75eec0cb6a4e098247151a8a25266e2266/yawl-0.3.2.03/word.list';
+
 const WOW24_URL = 'https://wordgameplayers.org/wp-content/uploads/2024/03/FINAL-WOW24-Full-Alphabetical.txt';
 
 module.exports = {
@@ -28,6 +31,7 @@ module.exports = {
     return updateTextDictionary({ dictionary, url: `${SCRABBLEWORDS_URL}/North-American/WWF.txt` });
   },
   'english/wow24.txt': (dictionary) => updateTextDictionary({ dictionary, url: WOW24_URL }),
+  'english/yawl.txt': (dictionary) => updateTextDictionary({ dictionary, url: YAWL_URL }),
 };
 
 // The source has the complete CSW22 and the changes made to it in CSW24.
