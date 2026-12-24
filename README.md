@@ -49,7 +49,7 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 - words are sorted alphabetically according to the collation rules of their language ([`Intl.Collator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Collator))
 - no duplicates, no empty lines, no surrounding whitespace, no byte order mark
 
-`bun run check` validates every dictionary against these rules.
+`bun run check` validates every dictionary against these rules. It also checks that the table above has the correct word counts.
 
 ## Updating
 

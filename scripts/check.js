@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const locales = require('./locales');
+const { readWordCount } = require('./readme');
 const { compareWords } = require('./words');
 
 const ROOT = path.join(__dirname, '..');
@@ -11,15 +12,33 @@ process.exitCode = checkAllDictionaries() ? 0 : 1;
 function checkAllDictionaries() {
   let allValid = true;
 
-  for (const [language, locale] of Object.entries(locales)) {
+  for (const language of listLanguages()) {
+    if (!locales[language]) {
+      report(language, ['missing from scripts/locales.js']);
+      allValid = false;
+      continue;
+    }
+
     for (const filename of listDictionaries(language)) {
-      const problems = checkDictionary(path.join(ROOT, language, filename), locale);
-      report(`${language}/${filename}`, problems);
+      const dictionary = `${language}/${filename}`;
+      const content = fs.readFileSync(path.join(ROOT, dictionary), 'utf8');
+      const problems = [...checkContent(content, locales[language]), ...checkWordCount(content, dictionary)];
+      report(dictionary, problems);
       allValid &&= problems.length === 0;
     }
   }
 
   return allValid;
+}
+
+function listLanguages() {
+  const directories = fs
+    .readdirSync(ROOT, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && entry.name !== 'node_modules')
+    .map((entry) => entry.name)
+    .filter((directory) => listDictionaries(directory).length > 0);
+
+  return Array.from(new Set([...Object.keys(locales), ...directories])).sort();
 }
 
 function listDictionaries(language) {
@@ -29,8 +48,7 @@ function listDictionaries(language) {
     .sort();
 }
 
-function checkDictionary(filePath, locale) {
-  const content = fs.readFileSync(filePath, 'utf8');
+function checkContent(content, locale) {
   const compare = compareWords(locale);
   const problems = [];
 
@@ -81,6 +99,17 @@ function checkDictionary(filePath, locale) {
   });
 
   return problems;
+}
+
+function checkWordCount(content, dictionary) {
+  const count = content.split('\n').length;
+  const readmeCount = readWordCount(dictionary);
+
+  if (typeof readmeCount === 'undefined') {
+    return ['missing from the table in README.md'];
+  }
+
+  return readmeCount === count ? [] : [`README.md says ${readmeCount} words, but there are ${count}`];
 }
 
 function report(name, problems) {

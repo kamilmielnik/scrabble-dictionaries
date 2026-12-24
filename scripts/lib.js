@@ -6,6 +6,7 @@ const { text } = require('stream/consumers');
 const { pipeline } = require('stream/promises');
 const unzipper = require('unzipper');
 const locales = require('./locales');
+const { updateWordCount } = require('./readme');
 const { extractWords } = require('./words');
 
 const ROOT = path.join(__dirname, '..');
@@ -44,16 +45,6 @@ function assertWordCount(filePath, count) {
   if (count === 0 || count < previousCount * (1 - MAX_WORD_COUNT_DROP)) {
     throw new Error(`Refusing to save ${filePath}: word count would change from ${previousCount} to ${count}`);
   }
-}
-
-function updateWordCount(dictionary, count) {
-  const readmePath = path.join(ROOT, 'README.md');
-  const readme = fs.readFileSync(readmePath, 'utf8');
-  const lines = readme.split('\n').map((line) => {
-    return line.includes(`](${dictionary})`) ? line.replace(/\| [\d,]+ \|/, `| ${count.toLocaleString('en')} |`) : line;
-  });
-
-  fs.writeFileSync(readmePath, lines.join('\n'));
 }
 
 async function getText(url) {
