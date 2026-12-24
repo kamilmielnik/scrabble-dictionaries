@@ -33,7 +33,7 @@
 | [English](english) | Collins Scrabble Words 2019 (CSW19) | [`csw19.txt`](english/csw19.txt) | 279,496 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [English](english) | Collins Scrabble Words 2022 (CSW22) | [`csw22.txt`](english/csw22.txt) | 279,077 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
 | [English](english) | Collins Scrabble Words 2024 (CSW24) | [`csw24.txt`](english/csw24.txt) | 280,887 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
-| [English](english) | ENABLE | [`enable.txt`](english/enable.txt) | 172,820 | [norvig.com](https://norvig.com/ngrams/) |
+| [English](english) | ENABLE | [`enable.txt`](english/enable.txt) | 172,823 | [dolph/dictionary](https://github.com/dolph/dictionary) |
 | [English](english) | ENABLE2K | [`enable2k.txt`](english/enable2k.txt) | 173,528 | [danvk/hybrid-boggle](https://github.com/danvk/hybrid-boggle) |
 | [English](english) | Words With Friends 5.90 | [`words-with-friends.txt`](english/words-with-friends.txt) | 173,098 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [English](english) | YAWL | [`yawl.txt`](english/yawl.txt) | 264,097 | [elasticdog/yawl](https://github.com/elasticdog/yawl) |

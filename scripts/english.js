@@ -1,6 +1,7 @@
 const { getText, saveDictionary, updateTextDictionary } = require('./lib');
 
-const ENABLE_URL = 'https://norvig.com/ngrams/enable1.txt';
+const ENABLE_URL =
+  'https://raw.githubusercontent.com/dolph/dictionary/233d25a56b9ac8bef906916ccf091a976995cce0/enable1.txt';
 
 const ENABLE2K_URL =
   'https://raw.githubusercontent.com/danvk/hybrid-boggle/1a87cec388c82b2e0957ea205921bc56ab426dc3/wordlists/enable2k.txt';

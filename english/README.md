@@ -72,7 +72,7 @@ This list corresponds to the 2007 edition (CSW07). It has two words that are mis
 Enhanced North American Benchmark Lexicon, a public domain word list that many word games are based on. This is the widely used version of it known as `enable1.txt`.
 
 - Download: [`enable.txt`](enable.txt)
-- Source: https://norvig.com/ngrams/enable1.txt
+- Source: https://github.com/dolph/dictionary/blob/233d25a56b9ac8bef906916ccf091a976995cce0/enable1.txt
 
 ## ENABLE2K
 
