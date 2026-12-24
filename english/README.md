@@ -1,8 +1,8 @@
 # English
 
-## NASPA Word List
+## Tournament Word List 2006
 
-> NASPA Word List (NWL, formerly Official Tournament and Club Word List, referred to as OTCWL, OWL, TWL) is the official word authority for tournament Scrabble in the USA and Canada.
+2006 edition of the Official Tournament and Club Word List (TWL06, also known as OWL2). It has been superseded by newer editions, now called NASPA Word List.
 
 - Download: [`twl06.txt`](twl06.txt)
 - Source: https://github.com/kord/scrabble-lookup/blob/f19fc4766ab630fcb3fbbf6200bcf46aa057b21b/data/twl06.txt
