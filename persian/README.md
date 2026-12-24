@@ -2,7 +2,7 @@
 
 ## Persian to Persian dictionary
 
-Headword list of the Moein Persian-to-Persian dictionary, taken from the [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) repository.
+Headword list of the Moein Persian-to-Persian dictionary, taken from the [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) repository. As of December 2026, the source was last changed on 11 January 2023.
 
 It is a general dictionary index rather than a curated word-game list. It contains:
 
