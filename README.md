@@ -36,6 +36,7 @@
 | [Romanian](romanian) | LOC 5.0 | [`loc-5.0.txt`](romanian/loc-5.0.txt) | 679,683 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | [Romanian](romanian) | LOC 4.1 | [`loc-4.1.txt`](romanian/loc-4.1.txt) | 640,503 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | [Romanian](romanian) | LOC 4.0 | [`loc-4.0.txt`](romanian/loc-4.0.txt) | 640,622 | [dexonline.ro](https://dexonline.ro/scrabble) |
+| [Spanish](spanish) | Lexicón FILE 2027 RC1 | [`file-2027-rc1.txt`](spanish/file-2027-rc1.txt) | 650,054 | [falquiboy/scrabble-words-validator](https://github.com/falquiboy/scrabble-words-validator) |
 | [Spanish](spanish) | Lexicón FILE 2017 | [`file-2017.txt`](spanish/file-2017.txt) | 639,293 | [falquiboy/scrabble-words-validator](https://github.com/falquiboy/scrabble-words-validator) |
 | [Spanish](spanish) | Lexicón FISE-2 2009 | [`fise-2.txt`](spanish/fise-2.txt) | 636,599 | [redeletras.com](https://www.redeletras.com/diccionario/) |
 | [Turkish](turkish) | Kelimelik | [`kelimelik.txt`](turkish/kelimelik.txt) | 64,374 | email |
@@ -60,7 +61,7 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 
 `bun run update` downloads every dictionary except Kelimelik from its source, normalizes it and updates its word count in the table above. Kelimelik was received by email and has to be updated manually.
 
-Final editions, such as TWL06 or ODS8, are downloaded from a fixed commit of their source. The Catalan, German, Persian, Polish, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
+Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed commit of their source. The Catalan, German, Persian, Polish, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
 
 The [Update](.github/workflows/update.yml) workflow runs the script on the first day of every month and opens a pull request if anything changed.
 

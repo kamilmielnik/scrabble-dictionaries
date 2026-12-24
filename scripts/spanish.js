@@ -1,5 +1,8 @@
 const { updateDictionary, updateTextDictionary } = require('./lib');
 
+const FILE_SOURCE_URL =
+  'https://raw.githubusercontent.com/falquiboy/scrabble-words-validator/65631db381292bd7d2d64a52746226d13bab2ea0';
+
 const DIGRAPHS = { Ç: 'CH', K: 'LL', W: 'RR' };
 
 module.exports = updateSpanish;
@@ -8,8 +11,16 @@ async function updateSpanish() {
   await updateTextDictionary({
     language: 'spanish',
     filename: 'file-2017.txt',
-    url: 'https://raw.githubusercontent.com/falquiboy/scrabble-words-validator/65631db381292bd7d2d64a52746226d13bab2ea0/spanish_words_normalized.txt',
+    url: `${FILE_SOURCE_URL}/spanish_words_normalized.txt`,
     getWord: expandDigraphs,
+  });
+
+  await updateTextDictionary({
+    language: 'spanish',
+    filename: 'file-2027-rc1.txt',
+    url: `${FILE_SOURCE_URL}/scripts/lexicon/FILE2027-RC1.txt`,
+    // The source writes digraphs in brackets, e.g. "CABA[LL]O".
+    getWord: (line) => line.replace(/[[\]]/g, ''),
   });
 
   await updateDictionary({
