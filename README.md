@@ -28,6 +28,7 @@
 | [English](english) | Tournament Word List 2006 (TWL06) | [`twl06.txt`](english/twl06.txt) | 178,691 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
 | [English](english) | Collins Scrabble Words (SOWPODS) | [`sowpods.txt`](english/sowpods.txt) | 267,752 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
 | [English](english) | Collins Scrabble Words 2012 (CSW12) | [`csw12.txt`](english/csw12.txt) | 270,163 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| [English](english) | Collins Scrabble Words 2015 (CSW15) | [`csw15.txt`](english/csw15.txt) | 276,663 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [English](english) | Collins Scrabble Words 2022 (CSW22) | [`csw22.txt`](english/csw22.txt) | 279,077 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
 | [English](english) | Collins Scrabble Words 2024 (CSW24) | [`csw24.txt`](english/csw24.txt) | 280,887 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
 | [French](french) | ODS9 | [`ods9.txt`](french/ods9.txt) | 416,349 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |

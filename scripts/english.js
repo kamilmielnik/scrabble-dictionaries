@@ -10,6 +10,7 @@ const WOW24_URL = 'https://wordgameplayers.org/wp-content/uploads/2024/03/FINAL-
 
 module.exports = {
   'english/csw12.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'British/CSW12.txt'),
+  'english/csw15.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'British/CSW15.txt'),
   'english/csw22.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/CSW22.txt` }),
   'english/csw24.txt': updateCsw24,
   'english/nwl2023.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/NWL2023.txt'),

@@ -39,6 +39,13 @@ This list corresponds to the 2007 edition (CSW07). It has two words that are mis
 - Download: [`csw12.txt`](csw12.txt)
 - Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/British/CSW12.txt
 
+## Collins Scrabble Words 2015
+
+2015 edition of Collins Scrabble Words (CSW15).
+
+- Download: [`csw15.txt`](csw15.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/British/CSW15.txt
+
 ## Collins Scrabble Words 2022
 
 2022 edition of Collins Scrabble Words (CSW22), also known as CSW21.
