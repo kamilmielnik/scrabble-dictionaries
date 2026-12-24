@@ -1,5 +1,8 @@
 const { getText, saveDictionary, updateTextDictionary } = require('./lib');
 
+const ODS5_URL =
+  'https://raw.githubusercontent.com/scrabblewords/scrabblewords/1170d075c02cb534aa0874c8edb246fc7343da58/words/French/ODS5.txt';
+
 const ODS6_URL =
   'https://raw.githubusercontent.com/xavave/Sharp-Scrabble-Solver/5ec94d67d599abbd5d5a71defef03c790b875dbf/Dawg/Resources/dico_dawgODS6.txt';
 
@@ -13,6 +16,7 @@ const ODS9_URL =
   'https://raw.githubusercontent.com/xavave/Sharp-Scrabble-Solver/5ec94d67d599abbd5d5a71defef03c790b875dbf/dico-sources/liste_alpha_ODS9.txt';
 
 module.exports = {
+  'french/ods5.txt': (dictionary) => updateTextDictionary({ dictionary, url: ODS5_URL }),
   'french/ods6.txt': updateOds6,
   'french/ods7.txt': (dictionary) => updateTextDictionary({ dictionary, url: ODS7_URL }),
   'french/ods8.txt': (dictionary) => updateTextDictionary({ dictionary, url: ODS8_URL }),

@@ -27,3 +27,10 @@ List of all words of ODS6 (L'Officiel du jeu Scrabble 6), in effect from 1 Janua
 
 - Download: [`ods6.txt`](ods6.txt)
 - Source: https://github.com/xavave/Sharp-Scrabble-Solver/blob/5ec94d67d599abbd5d5a71defef03c790b875dbf/Dawg/Resources/dico_dawgODS6.txt
+
+## ODS5
+
+List of all words of ODS5 (L'Officiel du jeu Scrabble 5), in effect from 1 January 2008 to 31 December 2011.
+
+- Download: [`ods5.txt`](ods5.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/French/ODS5.txt
