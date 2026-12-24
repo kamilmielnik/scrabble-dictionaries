@@ -3,6 +3,7 @@ module.exports = {
   english: 'en',
   french: 'fr',
   german: 'de',
+  italian: 'it',
   persian: 'fa',
   polish: 'pl',
   romanian: 'ro',

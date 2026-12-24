@@ -43,6 +43,7 @@
 | [French](french) | ODS5 | [`ods5.txt`](french/ods5.txt) | 378,989 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [French](french) | ODS4 | [`ods4.txt`](french/ods4.txt) | 369,085 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [German](german) | German wordlist used by Tanglet | [`german.txt`](german/german.txt) | 675,767 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
+| [Italian](italian) | ZINGA | [`zinga.txt`](italian/zinga.txt) | 661,563 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | [Polish](polish) | SJP.PL | [`sjp.txt`](polish/sjp.txt) | 3,266,731 | [sjp.pl](https://sjp.pl/sl/growy/) |
 | [Romanian](romanian) | LOC 6.0 | [`loc-6.0.txt`](romanian/loc-6.0.txt) | 706,463 | [dexonline.ro](https://dexonline.ro/scrabble) |
