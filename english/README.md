@@ -66,3 +66,10 @@ This list corresponds to the 2007 edition (CSW07). It has two words that are mis
 
 - Download: [`csw24.txt`](csw24.txt)
 - Source: https://github.com/kord/scrabble-lookup/blob/f19fc4766ab630fcb3fbbf6200bcf46aa057b21b/data/CSW22.txt with the [CSW24 changes](https://github.com/kord/scrabble-lookup/tree/f19fc4766ab630fcb3fbbf6200bcf46aa057b21b/data/csw-diffs) applied
+
+## ENABLE
+
+Enhanced North American Benchmark Lexicon, a public domain word list that many word games are based on. This is the widely used version of it known as `enable1.txt`.
+
+- Download: [`enable.txt`](enable.txt)
+- Source: https://norvig.com/ngrams/enable1.txt
