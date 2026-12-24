@@ -38,6 +38,7 @@
 | [English](english) | YAWL | [`yawl.txt`](english/yawl.txt) | 264,097 | [elasticdog/yawl](https://github.com/elasticdog/yawl) |
 | [French](french) | ODS9 | [`ods9.txt`](french/ods9.txt) | 416,349 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
 | [French](french) | ODS8 | [`ods8.txt`](french/ods8.txt) | 411,430 | [Thecoolsim/French-Scrabble-ODS8](https://github.com/Thecoolsim/French-Scrabble-ODS8) |
+| [French](french) | ODS7 | [`ods7.txt`](french/ods7.txt) | 393,672 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
 | [German](german) | German wordlist used by Tanglet | [`german.txt`](german/german.txt) | 675,767 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | [Polish](polish) | SJP.PL | [`sjp.txt`](polish/sjp.txt) | 3,266,731 | [sjp.pl](https://sjp.pl/sl/growy/) |
