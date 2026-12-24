@@ -9,6 +9,13 @@
 - Download: [`nwl2023.txt`](nwl2023.txt)
 - Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/NWL2023.txt
 
+## WGPO Official Words 2024
+
+Official word list of the [Word Game Players' Organization](https://wordgameplayers.org/wgpo-official-words/) (WOW24) for its tournaments in North America, in effect since 31 March 2024. It is similar to NWL2023, but has 167 words that NWL2023 does not have, and lacks 1,385 words that NWL2023 has.
+
+- Download: [`wow24.txt`](wow24.txt)
+- Source: https://wordgameplayers.org/wp-content/uploads/2024/03/FINAL-WOW24-Full-Alphabetical.txt
+
 ## Tournament Word List 2006
 
 2006 edition of the Official Tournament and Club Word List (TWL06, also known as OWL2). It has been superseded by newer editions, now called NASPA Word List.

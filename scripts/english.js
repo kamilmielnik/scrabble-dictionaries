@@ -6,6 +6,8 @@ const NWL2023_URL =
 const SOURCE_URL =
   'https://raw.githubusercontent.com/kord/scrabble-lookup/f19fc4766ab630fcb3fbbf6200bcf46aa057b21b/data';
 
+const WOW24_URL = 'https://wordgameplayers.org/wp-content/uploads/2024/03/FINAL-WOW24-Full-Alphabetical.txt';
+
 module.exports = updateEnglish;
 
 async function updateEnglish() {
@@ -13,6 +15,7 @@ async function updateEnglish() {
   await updateTextDictionary({ language: 'english', filename: 'sowpods.txt', url: `${SOURCE_URL}/sowpods.txt` });
   await updateTextDictionary({ language: 'english', filename: 'csw22.txt', url: `${SOURCE_URL}/CSW22.txt` });
   await updateCsw24();
+  await updateTextDictionary({ language: 'english', filename: 'wow24.txt', url: WOW24_URL });
 
   await updateTextDictionary({
     language: 'english',
