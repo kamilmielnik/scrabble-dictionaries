@@ -29,7 +29,13 @@ jobs:
         with:
           bun-version-file: .bun-version
       - run: bun install --frozen-lockfile
-      - run: bun run update
+
+      # Dictionaries that were updated still get a pull request when other ones fail. The last step reports the failures.
+      - name: Update dictionaries
+        id: update
+        continue-on-error: true
+        shell: bash
+        run: bun run update | tee "$RUNNER_TEMP/update.log"
 
       - name: Detect changes
         id: changes
@@ -58,6 +64,14 @@ jobs:
           {
             echo 'Result of `bun run update`. `bun run check` passed.'
             echo
+            if grep --quiet '^FAIL  ' "$RUNNER_TEMP/update.log"; then
+              echo "**Some dictionaries could not be updated**, see the [workflow run]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID):"
+              echo
+              echo '```'
+              grep '^FAIL  ' "$RUNNER_TEMP/update.log"
+              echo '```'
+              echo
+            fi
             echo '```'
             git show --stat --format= HEAD
             echo '```'
@@ -73,3 +87,22 @@ jobs:
           fi
 
           gh api --silent "repos/$GITHUB_REPOSITORY/pulls/$number/requested_reviewers" --raw-field 'reviewers[]=kamilmielnik'
+
+      - name: Report failures
+        if: always() && steps.update.outcome == 'failure'
+        run: |
+          failures=$(grep '^FAIL  ' "$RUNNER_TEMP/update.log" || echo 'FAIL  The update script crashed, see the log of the "Update dictionaries" step')
+
+          {
+            echo '## Some dictionaries could not be updated'
+            echo
+            echo '```'
+            echo "$failures"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          while read -r failure; do
+            echo "::error title=Cannot update dictionary::${failure#FAIL  }"
+          done <<< "$failures"
+
+          exit 1

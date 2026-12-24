@@ -65,7 +65,7 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 
 Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, German, Persian, Polish, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
 
-The [Update](.github/workflows/update.yml) workflow runs the script on the first day of every month and opens a pull request if anything changed.
+The [Update](.github/workflows/update.yml) workflow runs the script on the first day of every month and opens a pull request if anything changed. If some dictionaries cannot be updated, the other ones still are, but the run is marked as failed and lists what went wrong.
 
 ## Adding a dictionary
 
