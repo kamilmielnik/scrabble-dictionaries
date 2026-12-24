@@ -9,6 +9,7 @@ const locales = require('./locales');
 const { extractWords } = require('./words');
 
 const ROOT = path.join(__dirname, '..');
+const MAX_WORD_COUNT_DROP = 0.95;
 
 module.exports = {
   getText,
@@ -29,9 +30,20 @@ async function updateTextDictionary({ language, filename, url, getWord = (line) 
 
 function saveDictionary({ language, filename, file, isWantedWord }) {
   const words = extractWords(file, locales[language], isWantedWord);
-  fs.writeFileSync(path.join(ROOT, language, filename), words.join('\n'));
+  const filePath = path.join(ROOT, language, filename);
+  assertWordCount(filePath, words.length);
+  fs.writeFileSync(filePath, words.join('\n'));
   updateWordCount(`${language}/${filename}`, words.length);
   console.log(`Saved ${words.length} words to ${language}/${filename}`);
+}
+
+// Protects dictionaries from being overwritten when a source is broken, e.g. empty or replaced with an error page.
+function assertWordCount(filePath, count) {
+  const previousCount = fs.existsSync(filePath) ? fs.readFileSync(filePath, 'utf8').split('\n').length : 0;
+
+  if (count === 0 || count < previousCount * (1 - MAX_WORD_COUNT_DROP)) {
+    throw new Error(`Refusing to save ${filePath}: word count would change from ${previousCount} to ${count}`);
+  }
 }
 
 function updateWordCount(dictionary, count) {
