@@ -10,6 +10,7 @@
     "check": "bun ./scripts/check.js",
     "format": "oxfmt --check './scripts/**/*.js'",
     "format:fix": "oxfmt --write './scripts/**/*.js'",
+    "test": "bun test",
     "update": "bun ./scripts/update.js"
   },
   "dependencies": {
