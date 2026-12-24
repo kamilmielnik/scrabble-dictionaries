@@ -1,17 +1,18 @@
 const { getText, saveDictionary, updateTextDictionary } = require('./lib');
 
-const NWL2023_URL =
-  'https://raw.githubusercontent.com/scrabblewords/scrabblewords/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/NWL2023.txt';
-
 const SOURCE_URL =
   'https://raw.githubusercontent.com/kord/scrabble-lookup/f19fc4766ab630fcb3fbbf6200bcf46aa057b21b/data';
+
+const SCRABBLEWORDS_URL =
+  'https://raw.githubusercontent.com/scrabblewords/scrabblewords/1170d075c02cb534aa0874c8edb246fc7343da58/words';
 
 const WOW24_URL = 'https://wordgameplayers.org/wp-content/uploads/2024/03/FINAL-WOW24-Full-Alphabetical.txt';
 
 module.exports = {
+  'english/csw12.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'British/CSW12.txt'),
   'english/csw22.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/CSW22.txt` }),
   'english/csw24.txt': updateCsw24,
-  'english/nwl2023.txt': updateNwl2023,
+  'english/nwl2023.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/NWL2023.txt'),
   'english/sowpods.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/sowpods.txt` }),
   'english/twl06.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/twl06.txt` }),
   'english/wow24.txt': (dictionary) => updateTextDictionary({ dictionary, url: WOW24_URL }),
@@ -27,10 +28,10 @@ async function updateCsw24(dictionary) {
   saveDictionary({ dictionary, file: words.join('\n') });
 }
 
-async function updateNwl2023(dictionary) {
+async function updateDictionaryWithDefinitions(dictionary, path) {
   await updateTextDictionary({
     dictionary,
-    url: NWL2023_URL,
+    url: `${SCRABBLEWORDS_URL}/${path}`,
     // Every word is followed by its definition.
     getWord: (line) => line.split(' ')[0],
   });

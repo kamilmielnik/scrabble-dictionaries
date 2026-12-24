@@ -32,6 +32,13 @@ This list corresponds to the 2007 edition (CSW07). It has two words that are mis
 - Download: [`sowpods.txt`](sowpods.txt)
 - Source: https://github.com/kord/scrabble-lookup/blob/f19fc4766ab630fcb3fbbf6200bcf46aa057b21b/data/sowpods.txt
 
+## Collins Scrabble Words 2012
+
+2012 edition of Collins Scrabble Words (CSW12).
+
+- Download: [`csw12.txt`](csw12.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/British/CSW12.txt
+
 ## Collins Scrabble Words 2022
 
 2022 edition of Collins Scrabble Words (CSW22), also known as CSW21.
