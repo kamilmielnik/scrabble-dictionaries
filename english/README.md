@@ -20,6 +20,8 @@
 
 > Collins Scrabble Words (CSW, formerly SOWPODS) is the word list used in English-language tournament Scrabble in most countries except the US, Thailand and Canada.
 
+This list corresponds to the 2007 edition (CSW07). It has two words that are missing from the [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/British/CSW07.txt) copy of that edition: `fracks` and `phocomelies`. All other words are the same.
+
 - Download: [`sowpods.txt`](sowpods.txt)
 - Source: https://github.com/kord/scrabble-lookup/blob/f19fc4766ab630fcb3fbbf6200bcf46aa057b21b/data/sowpods.txt
 
