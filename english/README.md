@@ -80,3 +80,10 @@ Millennial edition of ENABLE from 2000, in the public domain.
 
 - Download: [`enable2k.txt`](enable2k.txt)
 - Source: https://github.com/danvk/hybrid-boggle/blob/1a87cec388c82b2e0957ea205921bc56ab426dc3/wordlists/enable2k.txt
+
+## Words With Friends
+
+Dictionary of the [Words With Friends](https://en.wikipedia.org/wiki/Words_with_Friends) game, based on ENABLE. It comes from version 5.90 of the game, released in 2013. Words added to the game later are missing.
+
+- Download: [`words-with-friends.txt`](words-with-friends.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/WWF.txt

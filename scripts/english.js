@@ -24,6 +24,9 @@ module.exports = {
   'english/nwl2023.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/NWL2023.txt'),
   'english/sowpods.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/sowpods.txt` }),
   'english/twl06.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/twl06.txt` }),
+  'english/words-with-friends.txt': (dictionary) => {
+    return updateTextDictionary({ dictionary, url: `${SCRABBLEWORDS_URL}/North-American/WWF.txt` });
+  },
   'english/wow24.txt': (dictionary) => updateTextDictionary({ dictionary, url: WOW24_URL }),
 };
 
