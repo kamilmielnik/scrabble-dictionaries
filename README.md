@@ -23,6 +23,7 @@
 | Language | Dictionary | File | Words | Source |
 | --- | --- | --- | ---: | --- |
 | [Catalan](catalan) | DISC | [`disc.txt`](catalan/disc.txt) | 645,491 | [jmontane/disc](https://github.com/jmontane/disc) |
+| [English](english) | NASPA Word List 2023 (NWL2023) | [`nwl2023.txt`](english/nwl2023.txt) | 196,601 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [English](english) | Tournament Word List 2006 (TWL06) | [`twl06.txt`](english/twl06.txt) | 178,691 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
 | [English](english) | Collins Scrabble Words (SOWPODS) | [`sowpods.txt`](english/sowpods.txt) | 267,752 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
 | [English](english) | Collins Scrabble Words 2024 (CSW24) | [`csw24.txt`](english/csw24.txt) | 280,887 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |

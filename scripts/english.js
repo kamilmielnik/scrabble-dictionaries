@@ -1,5 +1,8 @@
 const { getText, saveDictionary, updateTextDictionary } = require('./lib');
 
+const NWL2023_URL =
+  'https://raw.githubusercontent.com/scrabblewords/scrabblewords/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/NWL2023.txt';
+
 const SOURCE_URL =
   'https://raw.githubusercontent.com/kord/scrabble-lookup/f19fc4766ab630fcb3fbbf6200bcf46aa057b21b/data';
 
@@ -9,6 +12,14 @@ async function updateEnglish() {
   await updateTextDictionary({ language: 'english', filename: 'twl06.txt', url: `${SOURCE_URL}/twl06.txt` });
   await updateTextDictionary({ language: 'english', filename: 'sowpods.txt', url: `${SOURCE_URL}/sowpods.txt` });
   await updateCsw24();
+
+  await updateTextDictionary({
+    language: 'english',
+    filename: 'nwl2023.txt',
+    url: NWL2023_URL,
+    // Every word is followed by its definition.
+    getWord: (line) => line.split(' ')[0],
+  });
 }
 
 // The source has the complete CSW22 and the changes made to it in CSW24.

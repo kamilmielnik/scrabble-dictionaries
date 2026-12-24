@@ -1,5 +1,14 @@
 # English
 
+## NASPA Word List 2023
+
+> NASPA Word List (NWL, formerly Official Tournament and Club Word List, referred to as OTCWL, OWL, TWL) is the official word authority for tournament Scrabble in the USA and Canada.
+
+2023 edition (NWL2023), in effect since 29 February 2024.
+
+- Download: [`nwl2023.txt`](nwl2023.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/NWL2023.txt
+
 ## Tournament Word List 2006
 
 2006 edition of the Official Tournament and Club Word List (TWL06, also known as OWL2). It has been superseded by newer editions, now called NASPA Word List.
