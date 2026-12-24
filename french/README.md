@@ -34,3 +34,10 @@ List of all words of ODS5 (L'Officiel du jeu Scrabble 5), in effect from 1 Janua
 
 - Download: [`ods5.txt`](ods5.txt)
 - Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/French/ODS5.txt
+
+## ODS4
+
+List of all words of ODS4 (L'Officiel du jeu Scrabble 4), in effect from 1 January 2004 to 31 December 2007.
+
+- Download: [`ods4.txt`](ods4.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/French/ODS4.txt
