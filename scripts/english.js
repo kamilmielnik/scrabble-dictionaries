@@ -11,6 +11,7 @@ module.exports = updateEnglish;
 async function updateEnglish() {
   await updateTextDictionary({ language: 'english', filename: 'twl06.txt', url: `${SOURCE_URL}/twl06.txt` });
   await updateTextDictionary({ language: 'english', filename: 'sowpods.txt', url: `${SOURCE_URL}/sowpods.txt` });
+  await updateTextDictionary({ language: 'english', filename: 'csw22.txt', url: `${SOURCE_URL}/CSW22.txt` });
   await updateCsw24();
 
   await updateTextDictionary({

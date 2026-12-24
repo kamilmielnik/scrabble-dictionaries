@@ -26,6 +26,7 @@
 | [English](english) | NASPA Word List 2023 (NWL2023) | [`nwl2023.txt`](english/nwl2023.txt) | 196,601 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [English](english) | Tournament Word List 2006 (TWL06) | [`twl06.txt`](english/twl06.txt) | 178,691 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
 | [English](english) | Collins Scrabble Words (SOWPODS) | [`sowpods.txt`](english/sowpods.txt) | 267,752 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
+| [English](english) | Collins Scrabble Words 2022 (CSW22) | [`csw22.txt`](english/csw22.txt) | 279,077 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
 | [English](english) | Collins Scrabble Words 2024 (CSW24) | [`csw24.txt`](english/csw24.txt) | 280,887 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
 | [French](french) | ODS9 | [`ods9.txt`](french/ods9.txt) | 416,349 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
 | [French](french) | ODS8 | [`ods8.txt`](french/ods8.txt) | 411,430 | [Thecoolsim/French-Scrabble-ODS8](https://github.com/Thecoolsim/French-Scrabble-ODS8) |
