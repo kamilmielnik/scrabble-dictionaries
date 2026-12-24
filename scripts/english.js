@@ -2,6 +2,9 @@ const { getText, saveDictionary, updateTextDictionary } = require('./lib');
 
 const ENABLE_URL = 'https://norvig.com/ngrams/enable1.txt';
 
+const ENABLE2K_URL =
+  'https://raw.githubusercontent.com/danvk/hybrid-boggle/1a87cec388c82b2e0957ea205921bc56ab426dc3/wordlists/enable2k.txt';
+
 const SOURCE_URL =
   'https://raw.githubusercontent.com/kord/scrabble-lookup/f19fc4766ab630fcb3fbbf6200bcf46aa057b21b/data';
 
@@ -17,6 +20,7 @@ module.exports = {
   'english/csw22.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/CSW22.txt` }),
   'english/csw24.txt': updateCsw24,
   'english/enable.txt': (dictionary) => updateTextDictionary({ dictionary, url: ENABLE_URL }),
+  'english/enable2k.txt': (dictionary) => updateTextDictionary({ dictionary, url: ENABLE2K_URL }),
   'english/nwl2023.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/NWL2023.txt'),
   'english/sowpods.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/sowpods.txt` }),
   'english/twl06.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/twl06.txt` }),

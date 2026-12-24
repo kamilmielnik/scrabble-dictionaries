@@ -73,3 +73,10 @@ Enhanced North American Benchmark Lexicon, a public domain word list that many w
 
 - Download: [`enable.txt`](enable.txt)
 - Source: https://norvig.com/ngrams/enable1.txt
+
+## ENABLE2K
+
+Millennial edition of ENABLE from 2000, in the public domain.
+
+- Download: [`enable2k.txt`](enable2k.txt)
+- Source: https://github.com/danvk/hybrid-boggle/blob/1a87cec388c82b2e0957ea205921bc56ab426dc3/wordlists/enable2k.txt
