@@ -23,6 +23,7 @@
 | Language | Dictionary | File | Words | Source |
 | --- | --- | --- | ---: | --- |
 | [Catalan](catalan) | DISC | [`disc.txt`](catalan/disc.txt) | 645,491 | [jmontane/disc](https://github.com/jmontane/disc) |
+| [Dutch](dutch) | OpenTaal | [`opentaal.txt`](dutch/opentaal.txt) | 349,316 | [OpenTaal/opentaal-wordlist](https://github.com/OpenTaal/opentaal-wordlist) |
 | [English](english) | NASPA Word List 2023 (NWL2023) | [`nwl2023.txt`](english/nwl2023.txt) | 196,601 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [English](english) | WGPO Official Words 2024 (WOW24) | [`wow24.txt`](english/wow24.txt) | 195,383 | [wordgameplayers.org](https://wordgameplayers.org/wgpo-official-words/) |
 | [English](english) | Tournament Word List 2006 (TWL06) | [`twl06.txt`](english/twl06.txt) | 178,691 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
@@ -75,7 +76,7 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 
 `bun run update` downloads every dictionary except Kelimelik from its source, normalizes it and updates its word count in the table above. Kelimelik was received by email and has to be updated manually.
 
-Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, German, Persian, Polish, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
+Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Dutch, German, Persian, Polish, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
 
 The [Update](.github/workflows/update.yml) workflow runs the script on the first day of every month and opens a pull request if anything changed. If some dictionaries cannot be updated, the other ones still are, but the run is marked as failed and lists what went wrong.
 

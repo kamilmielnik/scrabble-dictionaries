@@ -1,5 +1,6 @@
 module.exports = {
   catalan: 'ca',
+  dutch: 'nl',
   english: 'en',
   french: 'fr',
   german: 'de',
