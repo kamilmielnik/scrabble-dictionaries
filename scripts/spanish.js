@@ -7,6 +7,7 @@ const DIGRAPHS = { Ç: 'CH', K: 'LL', W: 'RR' };
 
 module.exports = {
   'spanish/file-2017.txt': updateFile2017,
+  'spanish/file-2017-dem.txt': updateFile2017Dem,
   'spanish/file-2027-rc1.txt': updateFile2027,
   'spanish/fise-2.txt': updateFise2,
 };
@@ -24,13 +25,25 @@ function expandDigraphs(line) {
   return line.replace(/[ÇKW]/g, (letter) => DIGRAPHS[letter]);
 }
 
+async function updateFile2017Dem(dictionary) {
+  await updateTextDictionary({
+    dictionary,
+    url: `${FILE_SOURCE_URL}/scripts/lexicon/FILE2017-DEM-FEMELEX-RC4.txt`,
+    getWord: removeBrackets,
+  });
+}
+
 async function updateFile2027(dictionary) {
   await updateTextDictionary({
     dictionary,
     url: `${FILE_SOURCE_URL}/scripts/lexicon/FILE2027-RC1.txt`,
-    // The source writes digraphs in brackets, e.g. "CABA[LL]O".
-    getWord: (line) => line.replace(/[[\]]/g, ''),
+    getWord: removeBrackets,
   });
+}
+
+// The source writes digraphs in brackets, e.g. "CABA[LL]O".
+function removeBrackets(line) {
+  return line.replace(/[[\]]/g, '');
 }
 
 async function updateFise2(dictionary) {

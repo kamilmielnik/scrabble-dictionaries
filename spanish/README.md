@@ -21,3 +21,10 @@ Official dictionary of the Federación Internacional de Scrabble en Español (FI
 
 - Download: [`fise-2.txt`](fise-2.txt)
 - Source: https://www.redeletras.com/diccionario/
+
+## Lexicón FILE 2017 + DEM + FEMELEX RC4
+
+FILE 2017 with 20,590 more words from the DEM. Release candidate 4, from August 2026.
+
+- Download: [`file-2017-dem.txt`](file-2017-dem.txt)
+- Source: https://github.com/falquiboy/scrabble-words-validator/blob/65631db381292bd7d2d64a52746226d13bab2ea0/scripts/lexicon/FILE2017-DEM-FEMELEX-RC4.txt
