@@ -64,6 +64,7 @@
 | | ODS4 | [`ods4.txt`](french/ods4.txt) | 369,085 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [German](german) | German wordlist used by Tanglet | [`german.txt`](german/german.txt) | 675,767 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
 | | German wordlist used by Tanglet, original spelling | [`german-original-spelling.txt`](german/german-original-spelling.txt) | 675,992 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
+| [Icelandic](icelandic) | Netskrafl | [`netskrafl.txt`](icelandic/netskrafl.txt) | 2,755,916 | [mideind/Netskrafl](https://github.com/mideind/Netskrafl) |
 | [Italian](italian) | ZINGA | [`zinga.txt`](italian/zinga.txt) | 661,563 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | | Synonyms and antonyms dictionary headwords | [`moteradef-motezad.txt`](persian/moteradef-motezad.txt) | 19,759 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
@@ -103,7 +104,7 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 
 `bun run update` downloads every dictionary except Kelimelik from its source, normalizes it and updates its word count in the table above. Kelimelik was received by email and has to be updated manually.
 
-Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Dutch, German, Persian, Polish, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
+Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Dutch, German, Icelandic, Persian, Polish, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
 
 The [Update](.github/workflows/update.yml) workflow runs the script on the first day of every month and opens a pull request if anything changed. If some dictionaries cannot be updated, the other ones still are, but the run is marked as failed and lists what went wrong.
 
