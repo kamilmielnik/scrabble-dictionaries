@@ -6,6 +6,7 @@ module.exports = {
   german: 'de',
   icelandic: 'is',
   italian: 'it',
+  norwegian: 'nb',
   persian: 'fa',
   polish: 'pl',
   romanian: 'ro',
