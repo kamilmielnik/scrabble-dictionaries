@@ -66,6 +66,7 @@
 | | German wordlist used by Tanglet, original spelling | [`german-original-spelling.txt`](german/german-original-spelling.txt) | 675,992 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
 | [Italian](italian) | ZINGA | [`zinga.txt`](italian/zinga.txt) | 661,563 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
+| | Synonyms and antonyms dictionary headwords | [`moteradef-motezad.txt`](persian/moteradef-motezad.txt) | 19,759 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | [Polish](polish) | SJP.PL | [`sjp.txt`](polish/sjp.txt) | 3,266,731 | [sjp.pl](https://sjp.pl/sl/growy/) |
 | [Romanian](romanian) | LOC 6.0 | [`loc-6.0.txt`](romanian/loc-6.0.txt) | 706,463 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | | LOC 5.0 | [`loc-5.0.txt`](romanian/loc-5.0.txt) | 679,683 | [dexonline.ro](https://dexonline.ro/scrabble) |
@@ -88,6 +89,7 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 - words consist of letters only, except for:
   - `l·l` (ela geminada) in Catalan
   - spaces, dots and diacritics in [Persian](persian), which has multi-word expressions and abbreviations
+  - zero-width non-joiners in the [Persian](persian) `moteradef-motezad.txt`, which has compounds written with them
   - apostrophes in the [Turkish](turkish) `tla.txt`, which has inflected proper nouns
 
 `bun run check` validates every dictionary against these rules, except for the last one. It also checks that the table above has the correct word counts.

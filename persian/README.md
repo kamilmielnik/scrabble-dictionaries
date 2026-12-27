@@ -13,3 +13,12 @@ It is a general dictionary index rather than a curated word-game list. It contai
 
 - Download: [`persian.txt`](persian.txt)
 - Source: https://github.com/MansourM/persian-to-persian-dictionary/blob/main/moein/words.txt
+
+## Synonyms and antonyms dictionary
+
+Headword list of a Persian dictionary of synonyms and antonyms (مترادف و متضاد), taken from the same repository. As of December 2026, the source was last changed on 8 January 2023.
+
+It is not a curated word-game list. Compounds are written with a [zero-width non-joiner](https://en.wikipedia.org/wiki/Zero-width_non-joiner), and the source writes some multi-word entries without spaces.
+
+- Download: [`moteradef-motezad.txt`](moteradef-motezad.txt)
+- Source: https://github.com/MansourM/persian-to-persian-dictionary/blob/main/moteradef-motezad/dictionary-words-only.txt
