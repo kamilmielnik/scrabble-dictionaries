@@ -193,6 +193,13 @@ Fourth edition (OSPD4). This copy is TWL06 without 317 words, mostly offensive o
 - Download: [`ospd4.txt`](ospd4.txt)
 - Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/OSPD4.txt
 
+## Official Scrabble Players Dictionary
+
+Older edition of the dictionary, with words of up to 8 letters (OSPD). The source does not say which edition it is.
+
+- Download: [`ospd.txt`](ospd.txt)
+- Source: https://github.com/dolph/dictionary/blob/233d25a56b9ac8bef906916ccf091a976995cce0/ospd.txt
+
 ## Official Scrabble Words International
 
 Predecessor of Collins Scrabble Words (OSWI).
@@ -206,3 +213,17 @@ British word list with words of up to 9 letters. The source calls it `CD` and do
 
 - Download: [`cd.txt`](cd.txt)
 - Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/British/CD.txt
+
+## Popular English words
+
+Words that are both in ENABLE and in [Wiktionary's word frequency lists](https://en.wiktionary.org/wiki/Wiktionary:Frequency_lists#English). It is a list of common words, not a word-game dictionary.
+
+- Download: [`popular.txt`](popular.txt)
+- Source: https://github.com/dolph/dictionary/blob/233d25a56b9ac8bef906916ccf091a976995cce0/popular.txt
+
+## Webster's Second International
+
+The word list that Unix systems have in `/usr/share/dict/words`, based on the 1934 edition of Webster's New International Dictionary. It is a general word list with very few inflected forms. Words with capital letters are left out.
+
+- Download: [`webster-second.txt`](webster-second.txt)
+- Source: https://github.com/dolph/dictionary/blob/233d25a56b9ac8bef906916ccf091a976995cce0/unix-words

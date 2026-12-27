@@ -48,11 +48,14 @@
 | | Official Scrabble Players Dictionary 5 (OSPD5) | [`ospd5.txt`](english/ospd5.txt) | 109,928 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | | Official Scrabble Players Dictionary 4.1 (OSPD4.1) | [`ospd4.1.txt`](english/ospd4.1.txt) | 178,378 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | | Official Scrabble Players Dictionary 4 (OSPD4) | [`ospd4.txt`](english/ospd4.txt) | 178,374 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | Official Scrabble Players Dictionary (OSPD) | [`ospd.txt`](english/ospd.txt) | 79,339 | [dolph/dictionary](https://github.com/dolph/dictionary) |
 | | Words With Friends 5.90 | [`words-with-friends.txt`](english/words-with-friends.txt) | 173,098 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | | ENABLE2K | [`enable2k.txt`](english/enable2k.txt) | 173,528 | [danvk/hybrid-boggle](https://github.com/danvk/hybrid-boggle) |
 | | ENABLE | [`enable.txt`](english/enable.txt) | 172,823 | [dolph/dictionary](https://github.com/dolph/dictionary) |
 | | YAWL | [`yawl.txt`](english/yawl.txt) | 264,097 | [elasticdog/yawl](https://github.com/elasticdog/yawl) |
 | | CD | [`cd.txt`](english/cd.txt) | 82,158 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | Popular English words | [`popular.txt`](english/popular.txt) | 25,322 | [dolph/dictionary](https://github.com/dolph/dictionary) |
+| | Webster's Second International (Unix words) | [`webster-second.txt`](english/webster-second.txt) | 210,687 | [dolph/dictionary](https://github.com/dolph/dictionary) |
 | [French](french) | ODS9 | [`ods9.txt`](french/ods9.txt) | 416,349 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
 | | ODS8 | [`ods8.txt`](french/ods8.txt) | 411,430 | [Thecoolsim/French-Scrabble-ODS8](https://github.com/Thecoolsim/French-Scrabble-ODS8) |
 | | ODS7 | [`ods7.txt`](french/ods7.txt) | 393,672 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |

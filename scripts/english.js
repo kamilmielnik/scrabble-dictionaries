@@ -31,6 +31,7 @@ module.exports = {
   'english/nwl2018.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/NWL2018.txt'),
   'english/nwl2020.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/NWL2020.txt'),
   'english/nwl2023.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/NWL2023.txt'),
+  'english/ospd.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${DOLPH_URL}/ospd.txt` }),
   'english/ospd4.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/OSPD4.txt'),
   'english/ospd4.1.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/OSPD4.1.txt'),
   'english/ospd5.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/OSPD5.txt'),
@@ -39,10 +40,12 @@ module.exports = {
   'english/otcwl2016.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/OTCWL2016.txt'),
   'english/owl.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/OWL.txt'),
   'english/owl2.1.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/OWL2.1.txt'),
+  'english/popular.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${DOLPH_URL}/popular.txt` }),
   'english/sowpods.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/sowpods.txt` }),
   'english/sswl2015.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/SSWL2015.txt'),
   'english/sswl2016.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/SSWL2016.txt'),
   'english/twl06.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${SOURCE_URL}/twl06.txt` }),
+  'english/webster-second.txt': updateWebsterSecond,
   'english/words-with-friends.txt': (dictionary) => {
     return updateTextDictionary({ dictionary, url: `${SCRABBLEWORDS_URL}/North-American/WWF.txt` });
   },
@@ -66,6 +69,15 @@ async function updateDictionaryWithDefinitions(dictionary, path) {
     url: `${SCRABBLEWORDS_URL}/${path}`,
     // Every word is followed by its definition.
     getWord: (line) => line.split(' ')[0],
+  });
+}
+
+async function updateWebsterSecond(dictionary) {
+  await updateTextDictionary({
+    dictionary,
+    url: `${DOLPH_URL}/unix-words`,
+    // Words with capital letters are proper nouns.
+    getWord: (line) => (/[A-Z]/.test(line) ? '' : line),
   });
 }
 
