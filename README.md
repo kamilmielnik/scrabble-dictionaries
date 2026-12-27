@@ -63,6 +63,7 @@
 | | ODS5 | [`ods5.txt`](french/ods5.txt) | 378,989 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | | ODS4 | [`ods4.txt`](french/ods4.txt) | 369,085 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [German](german) | German wordlist used by Tanglet | [`german.txt`](german/german.txt) | 675,767 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
+| | German wordlist used by Tanglet, original spelling | [`german-original-spelling.txt`](german/german-original-spelling.txt) | 675,992 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
 | [Italian](italian) | ZINGA | [`zinga.txt`](italian/zinga.txt) | 661,563 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | [Polish](polish) | SJP.PL | [`sjp.txt`](polish/sjp.txt) | 3,266,731 | [sjp.pl](https://sjp.pl/sl/growy/) |
