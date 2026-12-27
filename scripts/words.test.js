@@ -28,6 +28,15 @@ describe('extractWords', () => {
     expect(extractWords('lz\nła\nma', 'pl')).toEqual(['lz', 'ła', 'ma']);
   });
 
+  test('sorts words that the collation considers equal in a stable order', () => {
+    const words = ['آبریز', 'آب\u200cریز'];
+    const isWantedWord = (word) => word.length > 0;
+    const expected = extractWords(words.join('\n'), 'fa', isWantedWord);
+
+    expect(expected).toHaveLength(2);
+    expect(extractWords(words.toReversed().join('\n'), 'fa', isWantedWord)).toEqual(expected);
+  });
+
   test('drops entries with anything other than letters', () => {
     expect(extractWords("ok\nco-op\nl'eau\ntwo words\nba1o\nabbr.", 'en')).toEqual(['ok']);
   });

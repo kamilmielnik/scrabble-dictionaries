@@ -19,5 +19,15 @@ function isWord(line) {
 }
 
 function compareWords(locale) {
-  return new Intl.Collator(locale).compare;
+  const { compare } = new Intl.Collator(locale);
+  // The collator ignores some characters, e.g. the Persian zero-width non-joiner.
+  return (a, b) => compare(a, b) || compareCodeUnits(a, b);
+}
+
+function compareCodeUnits(a, b) {
+  if (a === b) {
+    return 0;
+  }
+
+  return a < b ? -1 : 1;
 }
