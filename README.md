@@ -72,6 +72,10 @@
 | | LOC 5.0 | [`loc-5.0.txt`](romanian/loc-5.0.txt) | 679,683 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | | LOC 4.1 | [`loc-4.1.txt`](romanian/loc-4.1.txt) | 640,503 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | | LOC 4.0 | [`loc-4.0.txt`](romanian/loc-4.0.txt) | 640,622 | [dexonline.ro](https://dexonline.ro/scrabble) |
+| | LOC 6.0 without diacritics | [`loc-reduse-6.0.txt`](romanian/loc-reduse-6.0.txt) | 634,308 | [dexonline.ro](https://dexonline.ro/scrabble) |
+| | LOC 5.0 without diacritics | [`loc-reduse-5.0.txt`](romanian/loc-reduse-5.0.txt) | 610,767 | [dexonline.ro](https://dexonline.ro/scrabble) |
+| | LOC 4.1 without diacritics | [`loc-reduse-4.1.txt`](romanian/loc-reduse-4.1.txt) | 577,598 | [dexonline.ro](https://dexonline.ro/scrabble) |
+| | LOC 4.0 without diacritics | [`loc-reduse-4.0.txt`](romanian/loc-reduse-4.0.txt) | 577,709 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | [Spanish](spanish) | Lexicón FILE 2027 RC1 | [`file-2027-rc1.txt`](spanish/file-2027-rc1.txt) | 650,054 | [falquiboy/scrabble-words-validator](https://github.com/falquiboy/scrabble-words-validator) |
 | | Lexicón FILE 2017 | [`file-2017.txt`](spanish/file-2017.txt) | 639,293 | [falquiboy/scrabble-words-validator](https://github.com/falquiboy/scrabble-words-validator) |
 | | Lexicón FISE-2 2009 | [`fise-2.txt`](spanish/fise-2.txt) | 636,599 | [redeletras.com](https://www.redeletras.com/diccionario/) |
