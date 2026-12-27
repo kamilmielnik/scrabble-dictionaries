@@ -94,3 +94,115 @@ Yet Another Word List by Mendel Cooper, version 0.3.2 from 2008, in the public d
 
 - Download: [`yawl.txt`](yawl.txt)
 - Source: https://github.com/elasticdog/yawl/blob/86875d75eec0cb6a4e098247151a8a25266e2266/yawl-0.3.2.03/word.list
+
+## NASPA Word List 2020
+
+2020 edition (NWL2020). It is NWL2018 without 259 words, mostly offensive ones.
+
+- Download: [`nwl2020.txt`](nwl2020.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/NWL2020.txt
+
+## NASPA Word List 2018
+
+2018 edition (NWL2018).
+
+- Download: [`nwl2018.txt`](nwl2018.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/NWL2018.txt
+
+## Official Tournament and Club Word List 2016
+
+2016 edition (OTCWL2016). Later editions are called NASPA Word List.
+
+- Download: [`otcwl2016.txt`](otcwl2016.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/OTCWL2016.txt
+
+## Official Tournament and Club Word List 2014
+
+2014 edition (OTCWL2014).
+
+- Download: [`otcwl2014.txt`](otcwl2014.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/OTCWL2014.txt
+
+## Official Word List 2.1
+
+TWL06 with 4 more words: `geocache`, `geocached`, `geocaches` and `geocaching` (OWL2.1).
+
+- Download: [`owl2.1.txt`](owl2.1.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/OWL2.1.txt
+
+## Official Word List
+
+First edition of the Official Tournament and Club Word List (OWL), the predecessor of TWL06.
+
+- Download: [`owl.txt`](owl.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/OWL.txt
+
+## NASPA School Word List 2023
+
+NWL2023 without 854 words, many of them offensive, for school play (NSWL2023).
+
+- Download: [`nswl2023.txt`](nswl2023.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/NSWL2023.txt
+
+## NASPA School Word List 2020
+
+NWL2020 without 376 words, many of them offensive, for school play (NSWL2020).
+
+- Download: [`nswl2020.txt`](nswl2020.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/NSWL2020.txt
+
+## NASPA School Word List 2018
+
+NWL2018 without 593 words, many of them offensive, for school play (NSWL2018).
+
+- Download: [`nswl2018.txt`](nswl2018.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/NSWL2018.txt
+
+## School Scrabble Word List 2016
+
+OTCWL2016 without 465 words, many of them offensive, for school play (SSWL2016).
+
+- Download: [`sswl2016.txt`](sswl2016.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/SSWL2016.txt
+
+## School Scrabble Word List 2015
+
+OTCWL2014 without 453 words, many of them offensive, for school play (SSWL2015).
+
+- Download: [`sswl2015.txt`](sswl2015.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/SSWL2015.txt
+
+## Official Scrabble Players Dictionary 5
+
+Fifth edition of the dictionary for home and school play (OSPD5). This copy has no words longer than 12 letters.
+
+- Download: [`ospd5.txt`](ospd5.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/OSPD5.txt
+
+## Official Scrabble Players Dictionary 4.1
+
+OSPD4 with 4 more words: `geocache`, `geocached`, `geocaches` and `geocaching` (OSPD4.1).
+
+- Download: [`ospd4.1.txt`](ospd4.1.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/OSPD4.1.txt
+
+## Official Scrabble Players Dictionary 4
+
+Fourth edition (OSPD4). This copy is TWL06 without 317 words, mostly offensive ones.
+
+- Download: [`ospd4.txt`](ospd4.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/North-American/OSPD4.txt
+
+## Official Scrabble Words International
+
+Predecessor of Collins Scrabble Words (OSWI).
+
+- Download: [`oswi.txt`](oswi.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/British/OSWI.txt
+
+## CD
+
+British word list with words of up to 9 letters. The source calls it `CD` and does not say what it stands for.
+
+- Download: [`cd.txt`](cd.txt)
+- Source: https://github.com/scrabblewords/scrabblewords/blob/1170d075c02cb534aa0874c8edb246fc7343da58/words/British/CD.txt

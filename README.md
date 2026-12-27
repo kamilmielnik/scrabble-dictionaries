@@ -30,13 +30,29 @@
 | | Collins Scrabble Words 2015 (CSW15) | [`csw15.txt`](english/csw15.txt) | 276,663 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | | Collins Scrabble Words 2012 (CSW12) | [`csw12.txt`](english/csw12.txt) | 270,163 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | | Collins Scrabble Words (SOWPODS) | [`sowpods.txt`](english/sowpods.txt) | 267,752 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
+| | Official Scrabble Words International (OSWI) | [`oswi.txt`](english/oswi.txt) | 246,691 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | | NASPA Word List 2023 (NWL2023) | [`nwl2023.txt`](english/nwl2023.txt) | 196,601 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | NASPA Word List 2020 (NWL2020) | [`nwl2020.txt`](english/nwl2020.txt) | 191,852 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | NASPA Word List 2018 (NWL2018) | [`nwl2018.txt`](english/nwl2018.txt) | 192,111 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | Official Tournament and Club Word List 2016 (OTCWL2016) | [`otcwl2016.txt`](english/otcwl2016.txt) | 188,738 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | Official Tournament and Club Word List 2014 (OTCWL2014) | [`otcwl2014.txt`](english/otcwl2014.txt) | 187,632 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | Official Word List 2.1 (OWL2.1) | [`owl2.1.txt`](english/owl2.1.txt) | 178,695 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | | Tournament Word List 2006 (TWL06) | [`twl06.txt`](english/twl06.txt) | 178,691 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
+| | Official Word List (OWL) | [`owl.txt`](english/owl.txt) | 167,964 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | | WGPO Official Words 2024 (WOW24) | [`wow24.txt`](english/wow24.txt) | 195,383 | [wordgameplayers.org](https://wordgameplayers.org/wgpo-official-words/) |
+| | NASPA School Word List 2023 (NSWL2023) | [`nswl2023.txt`](english/nswl2023.txt) | 195,747 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | NASPA School Word List 2020 (NSWL2020) | [`nswl2020.txt`](english/nswl2020.txt) | 191,476 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | NASPA School Word List 2018 (NSWL2018) | [`nswl2018.txt`](english/nswl2018.txt) | 191,518 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | School Scrabble Word List 2016 (SSWL2016) | [`sswl2016.txt`](english/sswl2016.txt) | 188,273 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | School Scrabble Word List 2015 (SSWL2015) | [`sswl2015.txt`](english/sswl2015.txt) | 187,179 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | Official Scrabble Players Dictionary 5 (OSPD5) | [`ospd5.txt`](english/ospd5.txt) | 109,928 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | Official Scrabble Players Dictionary 4.1 (OSPD4.1) | [`ospd4.1.txt`](english/ospd4.1.txt) | 178,378 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| | Official Scrabble Players Dictionary 4 (OSPD4) | [`ospd4.txt`](english/ospd4.txt) | 178,374 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | | Words With Friends 5.90 | [`words-with-friends.txt`](english/words-with-friends.txt) | 173,098 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | | ENABLE2K | [`enable2k.txt`](english/enable2k.txt) | 173,528 | [danvk/hybrid-boggle](https://github.com/danvk/hybrid-boggle) |
 | | ENABLE | [`enable.txt`](english/enable.txt) | 172,823 | [dolph/dictionary](https://github.com/dolph/dictionary) |
 | | YAWL | [`yawl.txt`](english/yawl.txt) | 264,097 | [elasticdog/yawl](https://github.com/elasticdog/yawl) |
+| | CD | [`cd.txt`](english/cd.txt) | 82,158 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [French](french) | ODS9 | [`ods9.txt`](french/ods9.txt) | 416,349 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
 | | ODS8 | [`ods8.txt`](french/ods8.txt) | 411,430 | [Thecoolsim/French-Scrabble-ODS8](https://github.com/Thecoolsim/French-Scrabble-ODS8) |
 | | ODS7 | [`ods7.txt`](french/ods7.txt) | 393,672 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
