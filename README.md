@@ -79,6 +79,7 @@
 | | ODS6 | [`ods6.txt`](french/ods6.txt) | 386,266 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
 | | ODS5 | [`ods5.txt`](french/ods5.txt) | 378,989 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | | ODS4 | [`ods4.txt`](french/ods4.txt) | 369,085 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| [Galician](galician) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](galician/hunspell-wiktionary.txt) | 449,685 | [wooorm/dictionaries](https://github.com/wooorm/dictionaries) |
 | [German](german) | German wordlist used by Tanglet | [`german.txt`](german/german.txt) | 675,767 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
 | | German wordlist used by Tanglet, original spelling | [`german-original-spelling.txt`](german/german-original-spelling.txt) | 675,992 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
 | [Icelandic](icelandic) | Netskrafl | [`netskrafl.txt`](icelandic/netskrafl.txt) | 2,755,916 | [mideind/Netskrafl](https://github.com/mideind/Netskrafl) |

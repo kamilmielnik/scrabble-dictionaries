@@ -22,6 +22,7 @@ module.exports = {
   faroese: 'fo',
   finnish: 'fi',
   french: 'fr',
+  galician: 'gl',
   german: 'de',
   icelandic: 'is',
   indonesian: 'id',
