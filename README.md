@@ -103,6 +103,7 @@
 | [Lojban](lojban) | jbovlaste | [`jbovlaste.txt`](lojban/jbovlaste.txt) | 23,250 | [La-Lojban/sutysisku](https://github.com/La-Lojban/sutysisku) |
 | [Macedonian](macedonian) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](macedonian/hunspell-wiktionary.txt) | 842,056 | [wooorm/dictionaries](https://github.com/wooorm/dictionaries) |
 | [Malagasy](malagasy) | Rakibolana and Hunspell | [`rakibolana-hunspell.txt`](malagasy/rakibolana-hunspell.txt) | 49,816 | [Malagasy spell checker](https://addons.mozilla.org/firefox/addon/malagasy-spell-checker/) |
+| [Malay](malay) | MyEja and Wiktionary | [`myeja-wiktionary.txt`](malay/myeja-wiktionary.txt) | 59,735 | [MyEja Generasi Kedua](https://addons.mozilla.org/firefox/addon/myeja-generasi-kedua/) |
 | [Na'vi](navi) | Fwew | [`fwew.txt`](navi/fwew.txt) | 17,896 | [tirea/fwew](https://github.com/tirea/fwew) |
 | [Norwegian](norwegian) | NSF-ordlista 2026 (Bokmål) | [`nsf2026.txt`](norwegian/nsf2026.txt) | 949,050 | [scrabbleforbundet.no](https://www2.scrabbleforbundet.no/?p=5578) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |

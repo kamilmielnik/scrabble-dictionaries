@@ -44,6 +44,7 @@ module.exports = {
   lojban: 'en',
   macedonian: 'mk',
   malagasy: 'en',
+  malay: 'ms',
   navi: 'en',
   norwegian: 'nb',
   persian: 'fa',
