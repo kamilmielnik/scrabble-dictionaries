@@ -2,6 +2,7 @@
 // They have the locale of a language with a similar alphabet instead.
 module.exports = {
   catalan: 'ca',
+  chinese: 'zh',
   danish: 'da',
   dutch: 'nl',
   english: 'en',
@@ -18,7 +19,6 @@ module.exports = {
   navi: 'en',
   norwegian: 'nb',
   persian: 'fa',
-  pinyin: 'en',
   polish: 'pl',
   portuguese: 'pt',
   romanian: 'ro',
@@ -27,5 +27,4 @@ module.exports = {
   thai: 'th',
   turkish: 'tr',
   ukrainian: 'uk',
-  zhuyin: 'zh',
 };

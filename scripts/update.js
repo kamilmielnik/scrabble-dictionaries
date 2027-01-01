@@ -1,4 +1,5 @@
 const catalan = require('./catalan');
+const chinese = require('./chinese');
 const danish = require('./danish');
 const dutch = require('./dutch');
 const english = require('./english');
@@ -15,7 +16,6 @@ const lojban = require('./lojban');
 const navi = require('./navi');
 const norwegian = require('./norwegian');
 const persian = require('./persian');
-const pinyin = require('./pinyin');
 const polish = require('./polish');
 const portuguese = require('./portuguese');
 const romanian = require('./romanian');
@@ -24,10 +24,10 @@ const swedish = require('./swedish');
 const thai = require('./thai');
 const turkish = require('./turkish');
 const ukrainian = require('./ukrainian');
-const zhuyin = require('./zhuyin');
 
 const dictionaries = {
   ...catalan,
+  ...chinese,
   ...danish,
   ...dutch,
   ...english,
@@ -44,7 +44,6 @@ const dictionaries = {
   ...navi,
   ...norwegian,
   ...persian,
-  ...pinyin,
   ...polish,
   ...portuguese,
   ...romanian,
@@ -53,7 +52,6 @@ const dictionaries = {
   ...thai,
   ...turkish,
   ...ukrainian,
-  ...zhuyin,
 };
 
 run();

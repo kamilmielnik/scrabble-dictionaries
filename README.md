@@ -23,6 +23,8 @@
 | Language | Dictionary | File | Words | Source |
 | --- | --- | --- | ---: | --- |
 | [Catalan](catalan) | DISC | [`disc.txt`](catalan/disc.txt) | 645,491 | [jmontane/disc](https://github.com/jmontane/disc) |
+| [Chinese](chinese) | CC-CEDICT (pinyin) | [`cc-cedict-pinyin.txt`](chinese/cc-cedict-pinyin.txt) | 71,313 | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) |
+| | CC-CEDICT (zhuyin) | [`cc-cedict-zhuyin.txt`](chinese/cc-cedict-zhuyin.txt) | 71,222 | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) |
 | [Danish](danish) | COR | [`cor.txt`](danish/cor.txt) | 387,823 | [ordregister.dk](https://ordregister.dk) |
 | [Dutch](dutch) | OpenTaal | [`opentaal.txt`](dutch/opentaal.txt) | 349,316 | [OpenTaal/opentaal-wordlist](https://github.com/OpenTaal/opentaal-wordlist) |
 | [English](english) | Collins Scrabble Words 2024 (CSW24) | [`csw24.txt`](english/csw24.txt) | 280,887 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
@@ -78,7 +80,6 @@
 | [Norwegian](norwegian) | NSF-ordlista 2026 (Bokmål) | [`nsf2026.txt`](norwegian/nsf2026.txt) | 949,050 | [scrabbleforbundet.no](https://www2.scrabbleforbundet.no/?p=5578) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | | Synonyms and antonyms dictionary headwords | [`moteradef-motezad.txt`](persian/moteradef-motezad.txt) | 19,759 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
-| [Pinyin](pinyin) | CC-CEDICT | [`cc-cedict.txt`](pinyin/cc-cedict.txt) | 71,313 | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) |
 | [Polish](polish) | SJP.PL | [`sjp.txt`](polish/sjp.txt) | 3,266,731 | [sjp.pl](https://sjp.pl/sl/growy/) |
 | [Portuguese](portuguese) | Projecto Natura | [`natura.txt`](portuguese/natura.txt) | 410,010 | [natura.di.uminho.pt](https://natura.di.uminho.pt/download/sources/Dictionaries/wordlists/) |
 | [Romanian](romanian) | LOC 6.0 | [`loc-6.0.txt`](romanian/loc-6.0.txt) | 706,463 | [dexonline.ro](https://dexonline.ro/scrabble) |
@@ -98,7 +99,6 @@
 | [Turkish](turkish) | Kelimelik | [`kelimelik.txt`](turkish/kelimelik.txt) | 64,374 | email |
 | | Türk Dil Kurumu | [`tla.txt`](turkish/tla.txt) | 384,646 | [kkrypt0nn/wordlists](https://github.com/kkrypt0nn/wordlists) |
 | [Ukrainian](ukrainian) | VESUM | [`vesum.txt`](ukrainian/vesum.txt) | 3,389,377 | [brown-uk/dict_uk](https://github.com/brown-uk/dict_uk) |
-| [Zhuyin](zhuyin) | CC-CEDICT | [`cc-cedict.txt`](zhuyin/cc-cedict.txt) | 71,222 | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) |
 
 ## Format
 
@@ -122,7 +122,7 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 
 `bun run update` downloads every dictionary except Kelimelik from its source, normalizes it and updates its word count in the table above. Kelimelik was received by email and has to be updated manually.
 
-Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Dutch, German, Icelandic, Japanese, Persian, Pinyin, Polish, Portuguese, Romanian, Spanish FISE-2 and Zhuyin dictionaries are downloaded in their latest version.
+Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Chinese, Dutch, German, Icelandic, Japanese, Persian, Polish, Portuguese, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
 
 Some sources are compressed, so the script needs `bzip2`, `gzip` and `xz` to be installed.
 
