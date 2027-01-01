@@ -22,6 +22,7 @@ const finnish = require('./finnish');
 const french = require('./french');
 const galician = require('./galician');
 const german = require('./german');
+const greek = require('./greek');
 const icelandic = require('./icelandic');
 const indonesian = require('./indonesian');
 const ipaEnglish = require('./ipa-english');
@@ -67,6 +68,7 @@ const dictionaries = {
   ...french,
   ...galician,
   ...german,
+  ...greek,
   ...icelandic,
   ...indonesian,
   ...ipaEnglish,
