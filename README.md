@@ -148,6 +148,7 @@
 | [Ukrainian](ukrainian) | VESUM | [`vesum.txt`](ukrainian/vesum.txt) | 3,389,377 | [brown-uk/dict_uk](https://github.com/brown-uk/dict_uk) |
 | [Vietnamese](vietnamese) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](vietnamese/hunspell-wiktionary.txt) | 7,505 | [wooorm/dictionaries](https://github.com/wooorm/dictionaries) |
 | [Volapük](volapuk) | Wiktionary and Vödabuk | [`wiktionary-vodabuk.txt`](volapuk/wiktionary-vodabuk.txt) | 674,360 | [kaikki.org](https://kaikki.org/dictionary/) |
+| [Welsh](welsh) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](welsh/hunspell-wiktionary.txt) | 563,531 | [wooorm/dictionaries](https://github.com/wooorm/dictionaries) |
 | [Zhuyin](zhuyin) | CC-CEDICT | [`cc-cedict.txt`](zhuyin/cc-cedict.txt) | 71,222 | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) |
 
 ## Format

@@ -71,5 +71,6 @@ module.exports = {
   ukrainian: 'uk',
   vietnamese: 'vi',
   volapuk: 'de',
+  welsh: 'cy',
   zhuyin: 'zh',
 };
