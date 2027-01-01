@@ -25,6 +25,7 @@ const german = require('./german');
 const greek = require('./greek');
 const haitianCreole = require('./haitian-creole');
 const hausa = require('./hausa');
+const hawaiian = require('./hawaiian');
 const icelandic = require('./icelandic');
 const indonesian = require('./indonesian');
 const ipaEnglish = require('./ipa-english');
@@ -73,6 +74,7 @@ const dictionaries = {
   ...greek,
   ...haitianCreole,
   ...hausa,
+  ...hawaiian,
   ...icelandic,
   ...indonesian,
   ...ipaEnglish,
