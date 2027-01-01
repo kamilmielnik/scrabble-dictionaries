@@ -14,6 +14,7 @@ module.exports = {
   'ipa-english': 'en',
   italian: 'it',
   'japanese-hiragana': 'ja',
+  'japanese-romaji': 'en',
   lojban: 'en',
   norwegian: 'nb',
   persian: 'fa',
