@@ -19,5 +19,6 @@ module.exports = {
   portuguese: 'pt',
   romanian: 'ro',
   spanish: 'es',
+  swedish: 'sv',
   turkish: 'tr',
 };

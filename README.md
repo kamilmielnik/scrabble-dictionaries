@@ -88,6 +88,7 @@
 | | Lexicón FILE 2017 + DEM + FEMELEX RC4 | [`file-2017-dem.txt`](spanish/file-2017-dem.txt) | 659,883 | [falquiboy/scrabble-words-validator](https://github.com/falquiboy/scrabble-words-validator) |
 | | Lexicón FILE 2017 | [`file-2017.txt`](spanish/file-2017.txt) | 639,293 | [falquiboy/scrabble-words-validator](https://github.com/falquiboy/scrabble-words-validator) |
 | | Lexicón FISE-2 2009 | [`fise-2.txt`](spanish/fise-2.txt) | 636,599 | [redeletras.com](https://www.redeletras.com/diccionario/) |
+| [Swedish](swedish) | SAOL 13 and 14 | [`saol.txt`](swedish/saol.txt) | 135,595 | [Torbacka/wordlist](https://github.com/Torbacka/wordlist) |
 | [Turkish](turkish) | Kelimelik | [`kelimelik.txt`](turkish/kelimelik.txt) | 64,374 | email |
 | | Türk Dil Kurumu | [`tla.txt`](turkish/tla.txt) | 384,646 | [kkrypt0nn/wordlists](https://github.com/kkrypt0nn/wordlists) |
 
