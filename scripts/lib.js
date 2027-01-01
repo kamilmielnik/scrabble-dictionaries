@@ -4,7 +4,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { createInterface } = require('readline');
-const { text } = require('stream/consumers');
+const { buffer } = require('stream/consumers');
 const { pipeline } = require('stream/promises');
 const { setTimeout: sleep } = require('timers/promises');
 const unzipper = require('unzipper');
@@ -21,7 +21,9 @@ const MAX_DOWNLOAD_ATTEMPTS = 3;
 const RETRY_DELAY = 5_000;
 
 module.exports = {
+  assertNotEmpty,
   getText,
+  getZipEntries,
   readCompressedLines,
   saveDictionary,
   updateDictionary,
@@ -30,7 +32,7 @@ module.exports = {
 };
 
 async function updateDictionary({ dictionary, url, encoding, isWantedEntry }) {
-  const files = await downloadZipEntries(url, isWantedEntry, encoding);
+  const files = await getZipEntries(url, isWantedEntry, encoding);
   saveDictionary({ dictionary, file: files.join('\n') });
 }
 
@@ -40,7 +42,8 @@ async function updateTextDictionary({ dictionary, url, getWord = (line) => line,
 }
 
 // Every source is a function that returns words. They run one by one, because some of them need a lot of memory.
-async function updateMergedDictionary({ dictionary, sources, isWantedWord }) {
+// Words that depend on the ones from the other sources are fixed or removed by `cleanWords`.
+async function updateMergedDictionary({ dictionary, sources, cleanWords = (words) => words, isWantedWord }) {
   const words = new Set();
 
   for (const getWords of sources) {
@@ -52,7 +55,7 @@ async function updateMergedDictionary({ dictionary, sources, isWantedWord }) {
     }
   }
 
-  saveDictionary({ dictionary, file: Array.from(words).join('\n'), isWantedWord });
+  saveDictionary({ dictionary, file: cleanWords(Array.from(words)).join('\n'), isWantedWord });
 }
 
 // Other sources would hide that one of them is broken.
@@ -81,11 +84,11 @@ function assertWordCount(dictionary, count) {
   }
 }
 
-async function getText(url) {
-  return download(url, text);
+async function getText(url, encoding = 'utf8') {
+  return download(url, async (response) => (await buffer(response)).toString(encoding));
 }
 
-async function downloadZipEntries(url, isWantedEntry, encoding = 'utf8') {
+async function getZipEntries(url, isWantedEntry, encoding = 'utf8') {
   return withDownloadedFile(url, (filename) => readZipEntries(filename, isWantedEntry, encoding));
 }
 
@@ -192,7 +195,7 @@ async function readZipEntries(zipFilename, isWantedEntry, encoding) {
 
   for (const entry of directory.files.filter(isWantedEntry)) {
     const buffer = await entry.buffer();
-    files.push(buffer.toString(encoding));
+    files.push(new TextDecoder(encoding).decode(buffer));
   }
 
   return files;

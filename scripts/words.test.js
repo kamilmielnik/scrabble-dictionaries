@@ -1,5 +1,5 @@
 const { describe, expect, test } = require('bun:test');
-const { extractWords, hasVowel, isPlayableWord, isRomanNumeral } = require('./words');
+const { countSyllables, extractWords, hasVowel, isPlayableWord, isRomanNumeral, removeMarks } = require('./words');
 
 describe('extractWords', () => {
   test('returns no words for an empty file', () => {
@@ -81,7 +81,15 @@ test('hasVowel recognizes letters with diacritics', () => {
   expect(['km', 'ór', 'øl', 'yt'].map((word) => hasVowel(word))).toEqual([false, true, true, true]);
 });
 
+test('removeMarks removes only the given marks', () => {
+  expect(removeMarks('ọ́nụ̄', ['\u0301', '\u0304'])).toBe('ọnụ');
+});
+
 test('isRomanNumeral does not match words', () => {
   expect(['ii', 'xiv', 'xxi'].map(isRomanNumeral)).toEqual([true, true, true]);
   expect(['mi', 'vi', 'xi'].map(isRomanNumeral)).toEqual([false, false, false]);
+});
+
+test('countSyllables counts groups of vowels', () => {
+  expect(['krk', 'dom', 'głowa', 'река', 'été'].map(countSyllables)).toEqual([0, 1, 2, 2, 2]);
 });
