@@ -71,8 +71,8 @@
 | [Indonesian](indonesian) | KBBI | [`kbbi.txt`](indonesian/kbbi.txt) | 70,774 | [damzaky/kumpulan-kata-bahasa-indonesia-KBBI](https://github.com/damzaky/kumpulan-kata-bahasa-indonesia-KBBI) |
 | [IPA English](ipa-english) | ipa-dict | [`ipa-dict.txt`](ipa-english/ipa-dict.txt) | 79,226 | [open-dict-data/ipa-dict](https://github.com/open-dict-data/ipa-dict) |
 | [Italian](italian) | ZINGA | [`zinga.txt`](italian/zinga.txt) | 661,563 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
-| [Japanese Hiragana](japanese-hiragana) | JMdict | [`jmdict.txt`](japanese-hiragana/jmdict.txt) | 193,906 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) |
-| [Japanese Romaji](japanese-romaji) | JMdict | [`jmdict.txt`](japanese-romaji/jmdict.txt) | 193,279 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) |
+| [Japanese](japanese) | JMdict (hiragana) | [`jmdict-hiragana.txt`](japanese/jmdict-hiragana.txt) | 193,906 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) |
+| | JMdict (romaji) | [`jmdict-romaji.txt`](japanese/jmdict-romaji.txt) | 193,279 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) |
 | [Lojban](lojban) | jbovlaste | [`jbovlaste.txt`](lojban/jbovlaste.txt) | 23,250 | [La-Lojban/sutysisku](https://github.com/La-Lojban/sutysisku) |
 | [Na'vi](navi) | Fwew | [`fwew.txt`](navi/fwew.txt) | 17,896 | [tirea/fwew](https://github.com/tirea/fwew) |
 | [Norwegian](norwegian) | NSF-ordlista 2026 (Bokmål) | [`nsf2026.txt`](norwegian/nsf2026.txt) | 949,050 | [scrabbleforbundet.no](https://www2.scrabbleforbundet.no/?p=5578) |
