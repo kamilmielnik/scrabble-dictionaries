@@ -20,5 +20,6 @@ module.exports = {
   romanian: 'ro',
   spanish: 'es',
   swedish: 'sv',
+  thai: 'th',
   turkish: 'tr',
 };

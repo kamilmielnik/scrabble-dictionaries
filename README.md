@@ -89,6 +89,7 @@
 | | Lexicón FILE 2017 | [`file-2017.txt`](spanish/file-2017.txt) | 639,293 | [falquiboy/scrabble-words-validator](https://github.com/falquiboy/scrabble-words-validator) |
 | | Lexicón FISE-2 2009 | [`fise-2.txt`](spanish/fise-2.txt) | 636,599 | [redeletras.com](https://www.redeletras.com/diccionario/) |
 | [Swedish](swedish) | SAOL 13 and 14 | [`saol.txt`](swedish/saol.txt) | 135,595 | [Torbacka/wordlist](https://github.com/Torbacka/wordlist) |
+| [Thai](thai) | Royal Institute Dictionary | [`royal-institute.txt`](thai/royal-institute.txt) | 37,569 | [PyThaiNLP/pythainlp](https://github.com/PyThaiNLP/pythainlp) |
 | [Turkish](turkish) | Kelimelik | [`kelimelik.txt`](turkish/kelimelik.txt) | 64,374 | email |
 | | Türk Dil Kurumu | [`tla.txt`](turkish/tla.txt) | 384,646 | [kkrypt0nn/wordlists](https://github.com/kkrypt0nn/wordlists) |
 
@@ -106,6 +107,7 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
   - zero-width non-joiners in the [Persian](persian) `moteradef-motezad.txt`, which has compounds written with them
   - apostrophes in the [Turkish](turkish) `tla.txt`, which has inflected proper nouns
   - apostrophes in [Lojban](lojban), where they are letters
+  - combining marks in [Thai](thai), e.g. vowel signs
 
 `bun run check` validates every dictionary against these rules, except for the last one. It also checks that the table above has the correct word counts.
 
