@@ -28,6 +28,7 @@ const hausa = require('./hausa');
 const hawaiian = require('./hawaiian');
 const hungarian = require('./hungarian');
 const icelandic = require('./icelandic');
+const igbo = require('./igbo');
 const indonesian = require('./indonesian');
 const ipaEnglish = require('./ipa-english');
 const italian = require('./italian');
@@ -78,6 +79,7 @@ const dictionaries = {
   ...hawaiian,
   ...hungarian,
   ...icelandic,
+  ...igbo,
   ...indonesian,
   ...ipaEnglish,
   ...italian,

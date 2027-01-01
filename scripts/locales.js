@@ -30,6 +30,7 @@ module.exports = {
   hawaiian: 'haw',
   hungarian: 'hu',
   icelandic: 'is',
+  igbo: 'ig',
   indonesian: 'id',
   'ipa-english': 'en',
   italian: 'it',
