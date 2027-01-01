@@ -2,6 +2,7 @@
 // They have the locale of a language with a similar alphabet instead.
 module.exports = {
   afrikaans: 'af',
+  'anglo-saxon': 'en',
   catalan: 'ca',
   danish: 'da',
   dutch: 'nl',
