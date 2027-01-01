@@ -25,6 +25,7 @@
 | [Afrikaans](afrikaans) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](afrikaans/hunspell-wiktionary.txt) | 222,892 | [Afrikaans spell checker](https://addons.mozilla.org/firefox/addon/afrikaans-spell-checker/) |
 | [Anglo-Saxon](anglo-saxon) | Wiktionary and Bosworth-Toller | [`wiktionary-bosworth-toller.txt`](anglo-saxon/wiktionary-bosworth-toller.txt) | 149,900 | [kaikki.org](https://kaikki.org/dictionary/) |
 | [Arabic](arabic) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](arabic/hunspell-wiktionary.txt) | 507,032 | [LibreOffice/dictionaries](https://github.com/LibreOffice/dictionaries/tree/master/ar) |
+| [Armenian](armenian) | UniMorph, Hunspell and Wiktionary | [`unimorph-hunspell-wiktionary.txt`](armenian/unimorph-hunspell-wiktionary.txt) | 3,719,634 | [unimorph/hye](https://github.com/unimorph/hye) |
 | [Catalan](catalan) | DISC | [`disc.txt`](catalan/disc.txt) | 645,491 | [jmontane/disc](https://github.com/jmontane/disc) |
 | [Danish](danish) | COR | [`cor.txt`](danish/cor.txt) | 387,823 | [ordregister.dk](https://ordregister.dk) |
 | [Dutch](dutch) | OpenTaal | [`opentaal.txt`](dutch/opentaal.txt) | 349,316 | [OpenTaal/opentaal-wordlist](https://github.com/OpenTaal/opentaal-wordlist) |

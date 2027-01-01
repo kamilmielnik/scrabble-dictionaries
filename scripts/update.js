@@ -2,6 +2,7 @@ const { fork } = require('child_process');
 const afrikaans = require('./afrikaans');
 const angloSaxon = require('./anglo-saxon');
 const arabic = require('./arabic');
+const armenian = require('./armenian');
 const catalan = require('./catalan');
 const danish = require('./danish');
 const dutch = require('./dutch');
@@ -35,6 +36,7 @@ const dictionaries = {
   ...afrikaans,
   ...angloSaxon,
   ...arabic,
+  ...armenian,
   ...catalan,
   ...danish,
   ...dutch,
