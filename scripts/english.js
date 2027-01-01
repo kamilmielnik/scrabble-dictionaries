@@ -1,3 +1,4 @@
+const { updateIpaDict } = require('./ipa-dict');
 const { getText, saveDictionary, updateTextDictionary } = require('./lib');
 
 const DOLPH_URL = 'https://raw.githubusercontent.com/dolph/dictionary/233d25a56b9ac8bef906916ccf091a976995cce0';
@@ -25,6 +26,7 @@ module.exports = {
   'english/csw24.txt': updateCsw24,
   'english/enable.txt': (dictionary) => updateTextDictionary({ dictionary, url: `${DOLPH_URL}/enable1.txt` }),
   'english/enable2k.txt': (dictionary) => updateTextDictionary({ dictionary, url: ENABLE2K_URL }),
+  'english/ipa-dict.txt': updateIpaDict,
   'english/nswl2018.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/NSWL2018.txt'),
   'english/nswl2020.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/NSWL2020.txt'),
   'english/nswl2023.txt': (dictionary) => updateDictionaryWithDefinitions(dictionary, 'North-American/NSWL2023.txt'),

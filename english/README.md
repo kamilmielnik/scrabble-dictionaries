@@ -227,3 +227,10 @@ The word list that Unix systems have in `/usr/share/dict/words`, based on the 19
 
 - Download: [`webster-second.txt`](webster-second.txt)
 - Source: https://github.com/dolph/dictionary/blob/233d25a56b9ac8bef906916ccf091a976995cce0/unix-words
+
+## ipa-dict
+
+American pronunciations, written in the [International Phonetic Alphabet](https://en.wikipedia.org/wiki/International_Phonetic_Alphabet), of words that are in [Collins Scrabble Words 2024](#collins-scrabble-words-2024). Stress marks are removed, "ɫ" is written as "l" and "ɝ" as "əɹ" to match the tiles. The source lacks many regular plurals and verb forms, so their pronunciations are made from the base forms. It is not a dictionary made for word games. Only words of at least 2 letters are included.
+
+- Download: [`ipa-dict.txt`](ipa-dict.txt)
+- Source: https://github.com/open-dict-data/ipa-dict

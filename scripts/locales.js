@@ -12,7 +12,6 @@ module.exports = {
   german: 'de',
   icelandic: 'is',
   indonesian: 'id',
-  'ipa-english': 'en',
   italian: 'it',
   japanese: 'ja',
   lojban: 'en',

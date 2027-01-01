@@ -59,6 +59,7 @@
 | | CD | [`cd.txt`](english/cd.txt) | 82,158 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | | Popular English words | [`popular.txt`](english/popular.txt) | 25,322 | [dolph/dictionary](https://github.com/dolph/dictionary) |
 | | Webster's Second International (Unix words) | [`webster-second.txt`](english/webster-second.txt) | 210,687 | [dolph/dictionary](https://github.com/dolph/dictionary) |
+| | ipa-dict (pronunciations in IPA) | [`ipa-dict.txt`](english/ipa-dict.txt) | 79,226 | [open-dict-data/ipa-dict](https://github.com/open-dict-data/ipa-dict) |
 | [Estonian](estonian) | Ekilex | [`ekilex.txt`](estonian/ekilex.txt) | 4,990,239 | [KristjanPikhof/Estonian-Wordlist-Enriched-Ekilex](https://github.com/KristjanPikhof/Estonian-Wordlist-Enriched-Ekilex) |
 | [Finnish](finnish) | Nykysuomen sanalista | [`kotus.txt`](finnish/kotus.txt) | 91,619 | [hugovk/everyfinnishword](https://github.com/hugovk/everyfinnishword) |
 | [French](french) | ODS9 | [`ods9.txt`](french/ods9.txt) | 416,349 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
@@ -71,7 +72,6 @@
 | | German wordlist used by Tanglet, original spelling | [`german-original-spelling.txt`](german/german-original-spelling.txt) | 675,992 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
 | [Icelandic](icelandic) | Netskrafl | [`netskrafl.txt`](icelandic/netskrafl.txt) | 2,755,916 | [mideind/Netskrafl](https://github.com/mideind/Netskrafl) |
 | [Indonesian](indonesian) | KBBI | [`kbbi.txt`](indonesian/kbbi.txt) | 70,774 | [damzaky/kumpulan-kata-bahasa-indonesia-KBBI](https://github.com/damzaky/kumpulan-kata-bahasa-indonesia-KBBI) |
-| [IPA English](ipa-english) | ipa-dict | [`ipa-dict.txt`](ipa-english/ipa-dict.txt) | 79,226 | [open-dict-data/ipa-dict](https://github.com/open-dict-data/ipa-dict) |
 | [Italian](italian) | ZINGA | [`zinga.txt`](italian/zinga.txt) | 661,563 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [Japanese](japanese) | JMdict (hiragana) | [`jmdict-hiragana.txt`](japanese/jmdict-hiragana.txt) | 193,906 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) |
 | | JMdict (romaji) | [`jmdict-romaji.txt`](japanese/jmdict-romaji.txt) | 193,279 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) |

@@ -15,7 +15,7 @@ const SILENT_E = /^[^aeiou]*(?:qu)?[aeiouy][b-df-hj-np-tvz]$/;
 const DOUBLED_CONSONANT = /([b-df-hj-np-tv-z])\1$/;
 
 module.exports = {
-  'ipa-english/ipa-dict.txt': updateIpaDict,
+  updateIpaDict,
 };
 
 // The source has many proper nouns, so only pronunciations of words from an English dictionary are used.
