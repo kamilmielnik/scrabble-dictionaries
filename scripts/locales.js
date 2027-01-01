@@ -49,6 +49,7 @@ module.exports = {
   navi: 'en',
   norwegian: 'nb',
   occitan: 'fr',
+  'old-church-slavonic': 'ru',
   persian: 'fa',
   pinyin: 'en',
   polish: 'pl',

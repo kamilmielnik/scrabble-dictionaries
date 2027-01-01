@@ -47,6 +47,7 @@ const maori = require('./maori');
 const navi = require('./navi');
 const norwegian = require('./norwegian');
 const occitan = require('./occitan');
+const oldChurchSlavonic = require('./old-church-slavonic');
 const persian = require('./persian');
 const pinyin = require('./pinyin');
 const polish = require('./polish');
@@ -108,6 +109,7 @@ const dictionaries = {
   ...navi,
   ...norwegian,
   ...occitan,
+  ...oldChurchSlavonic,
   ...persian,
   ...pinyin,
   ...polish,
