@@ -101,6 +101,7 @@
 | [Latvian](latvian) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](latvian/hunspell-wiktionary.txt) | 4,280,019 | [wooorm/dictionaries](https://github.com/wooorm/dictionaries) |
 | [Lithuanian](lithuanian) | ispell-lt and Wiktionary | [`ispell-lt-wiktionary.txt`](lithuanian/ispell-lt-wiktionary.txt) | 6,669,379 | [wooorm/dictionaries](https://github.com/wooorm/dictionaries) |
 | [Lojban](lojban) | jbovlaste | [`jbovlaste.txt`](lojban/jbovlaste.txt) | 23,250 | [La-Lojban/sutysisku](https://github.com/La-Lojban/sutysisku) |
+| [Macedonian](macedonian) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](macedonian/hunspell-wiktionary.txt) | 842,056 | [wooorm/dictionaries](https://github.com/wooorm/dictionaries) |
 | [Na'vi](navi) | Fwew | [`fwew.txt`](navi/fwew.txt) | 17,896 | [tirea/fwew](https://github.com/tirea/fwew) |
 | [Norwegian](norwegian) | NSF-ordlista 2026 (Bokmål) | [`nsf2026.txt`](norwegian/nsf2026.txt) | 949,050 | [scrabbleforbundet.no](https://www2.scrabbleforbundet.no/?p=5578) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
