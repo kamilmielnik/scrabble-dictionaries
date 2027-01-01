@@ -40,6 +40,7 @@ module.exports = {
   klingon: 'en',
   latin: 'en',
   latvian: 'lv',
+  lithuanian: 'lt',
   lojban: 'en',
   navi: 'en',
   norwegian: 'nb',
