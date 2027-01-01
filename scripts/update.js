@@ -35,6 +35,7 @@ const irish = require('./irish');
 const italian = require('./italian');
 const japaneseHiragana = require('./japanese-hiragana');
 const japaneseRomaji = require('./japanese-romaji');
+const klingon = require('./klingon');
 const lojban = require('./lojban');
 const navi = require('./navi');
 const norwegian = require('./norwegian');
@@ -87,6 +88,7 @@ const dictionaries = {
   ...italian,
   ...japaneseHiragana,
   ...japaneseRomaji,
+  ...klingon,
   ...lojban,
   ...navi,
   ...norwegian,

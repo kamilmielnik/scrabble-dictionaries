@@ -37,6 +37,7 @@ module.exports = {
   italian: 'it',
   'japanese-hiragana': 'ja',
   'japanese-romaji': 'en',
+  klingon: 'en',
   lojban: 'en',
   navi: 'en',
   norwegian: 'nb',

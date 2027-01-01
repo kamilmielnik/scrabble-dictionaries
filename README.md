@@ -96,6 +96,7 @@
 | [Italian](italian) | ZINGA | [`zinga.txt`](italian/zinga.txt) | 661,563 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [Japanese Hiragana](japanese-hiragana) | JMdict | [`jmdict.txt`](japanese-hiragana/jmdict.txt) | 193,906 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) |
 | [Japanese Romaji](japanese-romaji) | JMdict | [`jmdict.txt`](japanese-romaji/jmdict.txt) | 193,279 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) |
+| [Klingon](klingon) | Klingon word list | [`piqad.txt`](klingon/piqad.txt) | 4,482 | [PanderMusubi/klingon](https://github.com/PanderMusubi/klingon) |
 | [Lojban](lojban) | jbovlaste | [`jbovlaste.txt`](lojban/jbovlaste.txt) | 23,250 | [La-Lojban/sutysisku](https://github.com/La-Lojban/sutysisku) |
 | [Na'vi](navi) | Fwew | [`fwew.txt`](navi/fwew.txt) | 17,896 | [tirea/fwew](https://github.com/tirea/fwew) |
 | [Norwegian](norwegian) | NSF-ordlista 2026 (Bokmål) | [`nsf2026.txt`](norwegian/nsf2026.txt) | 949,050 | [scrabbleforbundet.no](https://www2.scrabbleforbundet.no/?p=5578) |
