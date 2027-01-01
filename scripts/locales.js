@@ -16,6 +16,7 @@ module.exports = {
   norwegian: 'nb',
   persian: 'fa',
   polish: 'pl',
+  portuguese: 'pt',
   romanian: 'ro',
   spanish: 'es',
   turkish: 'tr',

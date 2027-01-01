@@ -75,6 +75,7 @@
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | | Synonyms and antonyms dictionary headwords | [`moteradef-motezad.txt`](persian/moteradef-motezad.txt) | 19,759 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | [Polish](polish) | SJP.PL | [`sjp.txt`](polish/sjp.txt) | 3,266,731 | [sjp.pl](https://sjp.pl/sl/growy/) |
+| [Portuguese](portuguese) | Projecto Natura | [`natura.txt`](portuguese/natura.txt) | 410,010 | [natura.di.uminho.pt](https://natura.di.uminho.pt/download/sources/Dictionaries/wordlists/) |
 | [Romanian](romanian) | LOC 6.0 | [`loc-6.0.txt`](romanian/loc-6.0.txt) | 706,463 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | | LOC 5.0 | [`loc-5.0.txt`](romanian/loc-5.0.txt) | 679,683 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | | LOC 4.1 | [`loc-4.1.txt`](romanian/loc-4.1.txt) | 640,503 | [dexonline.ro](https://dexonline.ro/scrabble) |
@@ -111,7 +112,9 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 
 `bun run update` downloads every dictionary except Kelimelik from its source, normalizes it and updates its word count in the table above. Kelimelik was received by email and has to be updated manually.
 
-Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Dutch, German, Icelandic, Persian, Polish, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
+Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Dutch, German, Icelandic, Persian, Polish, Portuguese, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
+
+Some sources are compressed, so the script needs `xz` to be installed.
 
 The [Update](.github/workflows/update.yml) workflow runs the script on the first day of every month and opens a pull request if anything changed. If some dictionaries cannot be updated, the other ones still are, but the run is marked as failed and lists what went wrong.
 

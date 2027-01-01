@@ -1,7 +1,9 @@
+const { spawn } = require('child_process');
 const { https } = require('follow-redirects');
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
+const { createInterface } = require('readline');
 const { text } = require('stream/consumers');
 const { pipeline } = require('stream/promises');
 const { setTimeout: sleep } = require('timers/promises');
@@ -20,6 +22,7 @@ const RETRY_DELAY = 5_000;
 
 module.exports = {
   getText,
+  readCompressedLines,
   saveDictionary,
   updateDictionary,
   updateMergedDictionary,
@@ -83,12 +86,34 @@ async function getText(url) {
 }
 
 async function downloadZipEntries(url, isWantedEntry, encoding = 'utf8') {
+  return withDownloadedFile(url, (filename) => readZipEntries(filename, isWantedEntry, encoding));
+}
+
+// Some files are larger than 1 GB when decompressed, so they are processed line by line.
+async function readCompressedLines({ url, command, encoding = 'utf8', onLine }) {
+  await withDownloadedFile(url, async (filename) => {
+    const decompression = spawn(command, ['--decompress', '--stdout', filename]);
+    const exitCode = new Promise((resolve, reject) => {
+      decompression.on('error', reject);
+      decompression.on('close', resolve);
+    });
+
+    decompression.stdout.setEncoding(encoding);
+    createInterface({ input: decompression.stdout, crlfDelay: Infinity }).on('line', onLine);
+
+    if ((await exitCode) !== 0) {
+      throw new Error(`Cannot decompress ${url}`);
+    }
+  });
+}
+
+async function withDownloadedFile(url, readFile) {
   const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'scrabble-dictionaries-'));
 
   try {
-    const zipFilename = path.join(tmpDir, 'archive.zip');
-    await downloadFile(url, zipFilename);
-    return await readZipEntries(zipFilename, isWantedEntry, encoding);
+    const filename = path.join(tmpDir, 'download');
+    await downloadFile(url, filename);
+    return await readFile(filename);
   } finally {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   }

@@ -13,6 +13,7 @@ const lojban = require('./lojban');
 const norwegian = require('./norwegian');
 const persian = require('./persian');
 const polish = require('./polish');
+const portuguese = require('./portuguese');
 const romanian = require('./romanian');
 const spanish = require('./spanish');
 const turkish = require('./turkish');
@@ -33,6 +34,7 @@ const dictionaries = {
   ...norwegian,
   ...persian,
   ...polish,
+  ...portuguese,
   ...romanian,
   ...spanish,
   ...turkish,
