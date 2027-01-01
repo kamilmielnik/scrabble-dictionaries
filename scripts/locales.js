@@ -45,6 +45,7 @@ module.exports = {
   macedonian: 'mk',
   malagasy: 'en',
   malay: 'ms',
+  maori: 'en',
   navi: 'en',
   norwegian: 'nb',
   persian: 'fa',
