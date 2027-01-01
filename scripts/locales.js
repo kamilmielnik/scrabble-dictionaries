@@ -3,6 +3,7 @@
 module.exports = {
   afrikaans: 'af',
   'anglo-saxon': 'en',
+  arabic: 'ar',
   catalan: 'ca',
   danish: 'da',
   dutch: 'nl',
