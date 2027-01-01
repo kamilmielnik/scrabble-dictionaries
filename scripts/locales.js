@@ -8,6 +8,7 @@ module.exports = {
   bambara: 'en',
   basque: 'es',
   bicolano: 'en',
+  breton: 'br',
   catalan: 'ca',
   danish: 'da',
   dutch: 'nl',

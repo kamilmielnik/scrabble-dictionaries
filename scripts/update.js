@@ -6,6 +6,7 @@ const armenian = require('./armenian');
 const bambara = require('./bambara');
 const basque = require('./basque');
 const bicolano = require('./bicolano');
+const breton = require('./breton');
 const catalan = require('./catalan');
 const danish = require('./danish');
 const dutch = require('./dutch');
@@ -43,6 +44,7 @@ const dictionaries = {
   ...bambara,
   ...basque,
   ...bicolano,
+  ...breton,
   ...catalan,
   ...danish,
   ...dutch,
