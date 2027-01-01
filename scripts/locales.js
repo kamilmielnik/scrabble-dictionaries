@@ -9,6 +9,7 @@ module.exports = {
   basque: 'es',
   bicolano: 'en',
   breton: 'br',
+  bulgarian: 'bg',
   catalan: 'ca',
   danish: 'da',
   dutch: 'nl',
