@@ -115,6 +115,7 @@
 | | CC-CEDICT and phrases | [`cc-cedict-phrases.txt`](pinyin/cc-cedict-phrases.txt) | 176,608 | [phrase-pinyin-data](https://github.com/mozillazg/phrase-pinyin-data) |
 | [Polish](polish) | SJP.PL | [`sjp.txt`](polish/sjp.txt) | 3,266,731 | [sjp.pl](https://sjp.pl/sl/growy/) |
 | [Portuguese](portuguese) | Projecto Natura | [`natura.txt`](portuguese/natura.txt) | 410,010 | [natura.di.uminho.pt](https://natura.di.uminho.pt/download/sources/Dictionaries/wordlists/) |
+| | VERO and Wiktionary | [`vero-wiktionary.txt`](portuguese/vero-wiktionary.txt) | 2,751,523 | [LibreOffice/dictionaries](https://github.com/LibreOffice/dictionaries/tree/master/pt_BR) |
 | [Romanian](romanian) | LOC 6.0 | [`loc-6.0.txt`](romanian/loc-6.0.txt) | 706,463 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | | LOC 5.0 | [`loc-5.0.txt`](romanian/loc-5.0.txt) | 679,683 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | | LOC 4.1 | [`loc-4.1.txt`](romanian/loc-4.1.txt) | 640,503 | [dexonline.ro](https://dexonline.ro/scrabble) |
