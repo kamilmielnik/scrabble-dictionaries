@@ -43,6 +43,7 @@ module.exports = {
   lithuanian: 'lt',
   lojban: 'en',
   macedonian: 'mk',
+  malagasy: 'en',
   navi: 'en',
   norwegian: 'nb',
   persian: 'fa',

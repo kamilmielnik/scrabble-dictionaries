@@ -41,6 +41,7 @@ const latvian = require('./latvian');
 const lithuanian = require('./lithuanian');
 const lojban = require('./lojban');
 const macedonian = require('./macedonian');
+const malagasy = require('./malagasy');
 const navi = require('./navi');
 const norwegian = require('./norwegian');
 const persian = require('./persian');
@@ -98,6 +99,7 @@ const dictionaries = {
   ...lithuanian,
   ...lojban,
   ...macedonian,
+  ...malagasy,
   ...navi,
   ...norwegian,
   ...persian,
