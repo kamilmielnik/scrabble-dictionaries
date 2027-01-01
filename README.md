@@ -71,6 +71,7 @@
 | [Indonesian](indonesian) | KBBI | [`kbbi.txt`](indonesian/kbbi.txt) | 70,774 | [damzaky/kumpulan-kata-bahasa-indonesia-KBBI](https://github.com/damzaky/kumpulan-kata-bahasa-indonesia-KBBI) |
 | [IPA English](ipa-english) | ipa-dict | [`ipa-dict.txt`](ipa-english/ipa-dict.txt) | 79,226 | [open-dict-data/ipa-dict](https://github.com/open-dict-data/ipa-dict) |
 | [Italian](italian) | ZINGA | [`zinga.txt`](italian/zinga.txt) | 661,563 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
+| [Japanese Hiragana](japanese-hiragana) | JMdict | [`jmdict.txt`](japanese-hiragana/jmdict.txt) | 193,906 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) |
 | [Lojban](lojban) | jbovlaste | [`jbovlaste.txt`](lojban/jbovlaste.txt) | 23,250 | [La-Lojban/sutysisku](https://github.com/La-Lojban/sutysisku) |
 | [Norwegian](norwegian) | NSF-ordlista 2026 (Bokmål) | [`nsf2026.txt`](norwegian/nsf2026.txt) | 949,050 | [scrabbleforbundet.no](https://www2.scrabbleforbundet.no/?p=5578) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
@@ -117,9 +118,9 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 
 `bun run update` downloads every dictionary except Kelimelik from its source, normalizes it and updates its word count in the table above. Kelimelik was received by email and has to be updated manually.
 
-Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Dutch, German, Icelandic, Persian, Polish, Portuguese, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
+Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Dutch, German, Icelandic, Japanese, Persian, Polish, Portuguese, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
 
-Some sources are compressed, so the script needs `bzip2` and `xz` to be installed.
+Some sources are compressed, so the script needs `bzip2`, `gzip` and `xz` to be installed.
 
 The [Update](.github/workflows/update.yml) workflow runs the script on the first day of every month and opens a pull request if anything changed. If some dictionaries cannot be updated, the other ones still are, but the run is marked as failed and lists what went wrong.
 

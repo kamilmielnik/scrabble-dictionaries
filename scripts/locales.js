@@ -13,6 +13,7 @@ module.exports = {
   indonesian: 'id',
   'ipa-english': 'en',
   italian: 'it',
+  'japanese-hiragana': 'ja',
   lojban: 'en',
   norwegian: 'nb',
   persian: 'fa',
