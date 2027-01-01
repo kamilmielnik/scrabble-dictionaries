@@ -23,6 +23,7 @@
 | Language | Dictionary | File | Words | Source |
 | --- | --- | --- | ---: | --- |
 | [Catalan](catalan) | DISC | [`disc.txt`](catalan/disc.txt) | 645,491 | [jmontane/disc](https://github.com/jmontane/disc) |
+| [Danish](danish) | COR | [`cor.txt`](danish/cor.txt) | 387,823 | [ordregister.dk](https://ordregister.dk) |
 | [Dutch](dutch) | OpenTaal | [`opentaal.txt`](dutch/opentaal.txt) | 349,316 | [OpenTaal/opentaal-wordlist](https://github.com/OpenTaal/opentaal-wordlist) |
 | [English](english) | Collins Scrabble Words 2024 (CSW24) | [`csw24.txt`](english/csw24.txt) | 280,887 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
 | | Collins Scrabble Words 2022 (CSW22) | [`csw22.txt`](english/csw22.txt) | 279,077 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |
