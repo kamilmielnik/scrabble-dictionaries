@@ -22,6 +22,7 @@ module.exports = {
   getText,
   saveDictionary,
   updateDictionary,
+  updateMergedDictionary,
   updateTextDictionary,
 };
 
@@ -33,6 +34,29 @@ async function updateDictionary({ dictionary, url, encoding, isWantedEntry }) {
 async function updateTextDictionary({ dictionary, url, getWord = (line) => line, isWantedWord }) {
   const file = await getText(url);
   saveDictionary({ dictionary, file: file.split('\n').map(getWord).join('\n'), isWantedWord });
+}
+
+// Every source is a function that returns words. They run one by one, because some of them need a lot of memory.
+async function updateMergedDictionary({ dictionary, sources, isWantedWord }) {
+  const words = new Set();
+
+  for (const getWords of sources) {
+    const sourceWords = Array.from(await getWords());
+    assertNotEmpty(sourceWords, `a source of ${dictionary}`);
+
+    for (const word of sourceWords) {
+      words.add(word);
+    }
+  }
+
+  saveDictionary({ dictionary, file: Array.from(words).join('\n'), isWantedWord });
+}
+
+// Other sources would hide that one of them is broken.
+function assertNotEmpty(words, source) {
+  if (words.length === 0) {
+    throw new Error(`No words from ${source}`);
+  }
 }
 
 function saveDictionary({ dictionary, file, isWantedWord }) {

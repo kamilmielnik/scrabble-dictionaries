@@ -1,3 +1,5 @@
+// Some languages have no rules in Intl.Collator, which would silently use the ones of the operating system.
+// They have the locale of a language with a similar alphabet instead.
 module.exports = {
   catalan: 'ca',
   danish: 'da',
@@ -10,6 +12,7 @@ module.exports = {
   icelandic: 'is',
   indonesian: 'id',
   italian: 'it',
+  lojban: 'en',
   norwegian: 'nb',
   persian: 'fa',
   polish: 'pl',
