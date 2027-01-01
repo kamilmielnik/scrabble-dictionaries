@@ -12,6 +12,7 @@ module.exports = {
   bulgarian: 'bg',
   catalan: 'ca',
   cornish: 'en',
+  croatian: 'hr',
   danish: 'da',
   dutch: 'nl',
   english: 'en',

@@ -10,6 +10,7 @@ const breton = require('./breton');
 const bulgarian = require('./bulgarian');
 const catalan = require('./catalan');
 const cornish = require('./cornish');
+const croatian = require('./croatian');
 const danish = require('./danish');
 const dutch = require('./dutch');
 const english = require('./english');
@@ -50,6 +51,7 @@ const dictionaries = {
   ...bulgarian,
   ...catalan,
   ...cornish,
+  ...croatian,
   ...danish,
   ...dutch,
   ...english,
