@@ -144,6 +144,7 @@
 | [Tswana](tswana) | Hunspell and texts | [`hunspell-texts.txt`](tswana/hunspell-texts.txt) | 61,845 | [Tswana spell checker](https://addons.mozilla.org/firefox/addon/tswana-spell-checker/) |
 | [Turkish](turkish) | Kelimelik | [`kelimelik.txt`](turkish/kelimelik.txt) | 64,374 | email |
 | | Türk Dil Kurumu | [`tla.txt`](turkish/tla.txt) | 384,646 | [kkrypt0nn/wordlists](https://github.com/kkrypt0nn/wordlists) |
+| [Tuvan](tuvan) | UniMorph, Apertium and Wiktionary | [`unimorph-apertium-wiktionary.txt`](tuvan/unimorph-apertium-wiktionary.txt) | 495,609 | [unimorph/tyv](https://github.com/unimorph/tyv) |
 | [Ukrainian](ukrainian) | VESUM | [`vesum.txt`](ukrainian/vesum.txt) | 3,389,377 | [brown-uk/dict_uk](https://github.com/brown-uk/dict_uk) |
 | [Zhuyin](zhuyin) | CC-CEDICT | [`cc-cedict.txt`](zhuyin/cc-cedict.txt) | 71,222 | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) |
 
