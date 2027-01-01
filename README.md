@@ -140,6 +140,7 @@
 | [Tagalog](tagalog) | Tagalog dictionaries and texts | [`dictionaries-texts.txt`](tagalog/dictionaries-texts.txt) | 136,445 | [raymelon/tagalog-dictionary-scraper](https://github.com/raymelon/tagalog-dictionary-scraper) |
 | [Tamil](tamil) | Tamil dictionaries and texts | [`dictionaries-texts.txt`](tamil/dictionaries-texts.txt) | 487,267 | [Tamil Spell Checker for Firefox](https://addons.mozilla.org/firefox/addon/tamil-spell-checker-for-firefo/) |
 | [Thai](thai) | Royal Institute Dictionary | [`royal-institute.txt`](thai/royal-institute.txt) | 37,569 | [PyThaiNLP/pythainlp](https://github.com/PyThaiNLP/pythainlp) |
+| | PyThaiNLP and Wiktionary | [`pythainlp-wiktionary.txt`](thai/pythainlp-wiktionary.txt) | 72,921 | [PyThaiNLP/pythainlp](https://github.com/PyThaiNLP/pythainlp) |
 | [Turkish](turkish) | Kelimelik | [`kelimelik.txt`](turkish/kelimelik.txt) | 64,374 | email |
 | | Türk Dil Kurumu | [`tla.txt`](turkish/tla.txt) | 384,646 | [kkrypt0nn/wordlists](https://github.com/kkrypt0nn/wordlists) |
 | [Ukrainian](ukrainian) | VESUM | [`vesum.txt`](ukrainian/vesum.txt) | 3,389,377 | [brown-uk/dict_uk](https://github.com/brown-uk/dict_uk) |
