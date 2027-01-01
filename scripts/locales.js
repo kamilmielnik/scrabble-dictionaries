@@ -58,6 +58,7 @@ module.exports = {
   russian: 'ru',
   'scottish-gaelic': 'en',
   serbian: 'sr',
+  slovak: 'sk',
   spanish: 'es',
   swedish: 'sv',
   thai: 'th',
