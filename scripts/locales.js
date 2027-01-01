@@ -28,6 +28,7 @@ module.exports = {
   'haitian-creole': 'fr',
   hausa: 'ha',
   hawaiian: 'haw',
+  hungarian: 'hu',
   icelandic: 'is',
   indonesian: 'id',
   'ipa-english': 'en',
