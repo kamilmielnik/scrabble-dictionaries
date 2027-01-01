@@ -126,6 +126,7 @@
 | | LOC 4.0 without diacritics | [`loc-reduse-4.0.txt`](romanian/loc-reduse-4.0.txt) | 577,709 | [dexonline.ro](https://dexonline.ro/scrabble) |
 | [Russian](russian) | Russian nouns | [`nouns-wiktionary.txt`](russian/nouns-wiktionary.txt) | 59,614 | [Harrix/Russian-Nouns](https://github.com/Harrix/Russian-Nouns) |
 | | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](russian/hunspell-wiktionary.txt) | 1,651,334 | [wooorm/dictionaries](https://github.com/wooorm/dictionaries) |
+| [Scottish Gaelic](scottish-gaelic) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](scottish-gaelic/hunspell-wiktionary.txt) | 182,943 | [LibreOffice/dictionaries](https://github.com/LibreOffice/dictionaries/tree/master/gd_GB) |
 | [Spanish](spanish) | Lexicón FILE 2027 RC1 | [`file-2027-rc1.txt`](spanish/file-2027-rc1.txt) | 650,054 | [falquiboy/scrabble-words-validator](https://github.com/falquiboy/scrabble-words-validator) |
 | | Lexicón FILE 2017 + DEM + FEMELEX RC4 | [`file-2017-dem.txt`](spanish/file-2017-dem.txt) | 659,883 | [falquiboy/scrabble-words-validator](https://github.com/falquiboy/scrabble-words-validator) |
 | | Lexicón FILE 2017 | [`file-2017.txt`](spanish/file-2017.txt) | 639,293 | [falquiboy/scrabble-words-validator](https://github.com/falquiboy/scrabble-words-validator) |
