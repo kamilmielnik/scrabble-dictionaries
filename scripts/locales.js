@@ -33,6 +33,7 @@ module.exports = {
   igbo: 'ig',
   indonesian: 'id',
   'ipa-english': 'en',
+  irish: 'ga',
   italian: 'it',
   'japanese-hiragana': 'ja',
   'japanese-romaji': 'en',
