@@ -58,6 +58,7 @@
 | | Popular English words | [`popular.txt`](english/popular.txt) | 25,322 | [dolph/dictionary](https://github.com/dolph/dictionary) |
 | | Webster's Second International (Unix words) | [`webster-second.txt`](english/webster-second.txt) | 210,687 | [dolph/dictionary](https://github.com/dolph/dictionary) |
 | [Estonian](estonian) | Ekilex | [`ekilex.txt`](estonian/ekilex.txt) | 4,990,239 | [KristjanPikhof/Estonian-Wordlist-Enriched-Ekilex](https://github.com/KristjanPikhof/Estonian-Wordlist-Enriched-Ekilex) |
+| [Finnish](finnish) | Nykysuomen sanalista | [`kotus.txt`](finnish/kotus.txt) | 91,619 | [hugovk/everyfinnishword](https://github.com/hugovk/everyfinnishword) |
 | [French](french) | ODS9 | [`ods9.txt`](french/ods9.txt) | 416,349 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |
 | | ODS8 | [`ods8.txt`](french/ods8.txt) | 411,430 | [Thecoolsim/French-Scrabble-ODS8](https://github.com/Thecoolsim/French-Scrabble-ODS8) |
 | | ODS7 | [`ods7.txt`](french/ods7.txt) | 393,672 | [xavave/Sharp-Scrabble-Solver](https://github.com/xavave/Sharp-Scrabble-Solver) |

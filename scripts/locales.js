@@ -4,6 +4,7 @@ module.exports = {
   dutch: 'nl',
   english: 'en',
   estonian: 'et',
+  finnish: 'fi',
   french: 'fr',
   german: 'de',
   icelandic: 'is',
