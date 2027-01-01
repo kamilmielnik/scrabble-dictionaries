@@ -1,6 +1,7 @@
 // Some languages have no rules in Intl.Collator, which would silently use the ones of the operating system.
 // They have the locale of a language with a similar alphabet instead.
 module.exports = {
+  afrikaans: 'af',
   catalan: 'ca',
   danish: 'da',
   dutch: 'nl',
