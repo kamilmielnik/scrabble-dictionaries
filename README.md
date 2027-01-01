@@ -150,6 +150,7 @@
 | [Volapük](volapuk) | Wiktionary and Vödabuk | [`wiktionary-vodabuk.txt`](volapuk/wiktionary-vodabuk.txt) | 674,360 | [kaikki.org](https://kaikki.org/dictionary/) |
 | [Welsh](welsh) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](welsh/hunspell-wiktionary.txt) | 563,531 | [wooorm/dictionaries](https://github.com/wooorm/dictionaries) |
 | [Zhuyin](zhuyin) | CC-CEDICT | [`cc-cedict.txt`](zhuyin/cc-cedict.txt) | 71,222 | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) |
+| | CC-CEDICT and phrases | [`cc-cedict-phrases.txt`](zhuyin/cc-cedict-phrases.txt) | 175,949 | [phrase-pinyin-data](https://github.com/mozillazg/phrase-pinyin-data) |
 
 ## Format
 
