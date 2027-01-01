@@ -69,6 +69,7 @@
 | | German wordlist used by Tanglet, original spelling | [`german-original-spelling.txt`](german/german-original-spelling.txt) | 675,992 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
 | [Icelandic](icelandic) | Netskrafl | [`netskrafl.txt`](icelandic/netskrafl.txt) | 2,755,916 | [mideind/Netskrafl](https://github.com/mideind/Netskrafl) |
 | [Indonesian](indonesian) | KBBI | [`kbbi.txt`](indonesian/kbbi.txt) | 70,774 | [damzaky/kumpulan-kata-bahasa-indonesia-KBBI](https://github.com/damzaky/kumpulan-kata-bahasa-indonesia-KBBI) |
+| [IPA English](ipa-english) | ipa-dict | [`ipa-dict.txt`](ipa-english/ipa-dict.txt) | 79,226 | [open-dict-data/ipa-dict](https://github.com/open-dict-data/ipa-dict) |
 | [Italian](italian) | ZINGA | [`zinga.txt`](italian/zinga.txt) | 661,563 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [Lojban](lojban) | jbovlaste | [`jbovlaste.txt`](lojban/jbovlaste.txt) | 23,250 | [La-Lojban/sutysisku](https://github.com/La-Lojban/sutysisku) |
 | [Norwegian](norwegian) | NSF-ordlista 2026 (Bokmål) | [`nsf2026.txt`](norwegian/nsf2026.txt) | 949,050 | [scrabbleforbundet.no](https://www2.scrabbleforbundet.no/?p=5578) |
