@@ -1,8 +1,19 @@
 const LETTERS_AND_ELA_GEMINADA = /^(?:\p{L}|l·l)+$/u;
+const LETTERS_AND_MARKS = /^[\p{L}\p{M}]+$/u;
+const MARKS = /\p{M}/gu;
+const VOWEL = /[aeiouyæøœɔəɛıαεηιουωаеиоуыэюяєіաեէըիոօև]/;
+// Characters that look like other letters, e.g. the micro sign, ligatures and half-width katakana.
+const COMPATIBILITY_LETTER = /[ªµºﬀ-ﬆｦ-ﾟ]/;
+// Without the ones that are also words in many languages, e.g. "vi" and "xi".
+const ROMAN_NUMERAL = /^(?:x*(?:i{2,3}|iv|ix|vi{2,3})|xvi|x{2,}(?:i|v|vi)?)$/;
+const MIN_PLAYABLE_LENGTH = 2;
 
 module.exports = {
   compareWords,
   extractWords,
+  hasVowel,
+  isPlayableWord,
+  isRomanNumeral,
 };
 
 function extractWords(file, locale, isWantedWord = isWord) {
@@ -16,6 +27,24 @@ function extractWords(file, locale, isWantedWord = isWord) {
 
 function isWord(line) {
   return LETTERS_AND_ELA_GEMINADA.test(line);
+}
+
+// Some alphabets have letters that Unicode does not consider letters, e.g. the apostrophe in Ukrainian.
+function isPlayableWord(word, extraLetters = '') {
+  const letters = Array.from(word.replace(MARKS, ''));
+  const isLetter = (character) => LETTERS_AND_MARKS.test(character) || extraLetters.includes(character);
+  return letters.length >= MIN_PLAYABLE_LENGTH && letters.every(isLetter) && !COMPATIBILITY_LETTER.test(word);
+}
+
+function isRomanNumeral(word) {
+  return ROMAN_NUMERAL.test(word);
+}
+
+// Spell checkers accept abbreviations, e.g. "km". Most of them have no vowels, unlike words in most languages.
+// Some languages have consonants that make syllables on their own, e.g. "r" in the Czech "krk".
+function hasVowel(word, syllabicConsonants = '') {
+  const letters = Array.from(word.normalize('NFD'));
+  return letters.some((letter) => VOWEL.test(letter) || syllabicConsonants.includes(letter));
 }
 
 function compareWords(locale) {

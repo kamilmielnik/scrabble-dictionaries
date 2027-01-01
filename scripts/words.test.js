@@ -1,5 +1,5 @@
 const { describe, expect, test } = require('bun:test');
-const { extractWords } = require('./words');
+const { extractWords, hasVowel, isPlayableWord, isRomanNumeral } = require('./words');
 
 describe('extractWords', () => {
   test('returns no words for an empty file', () => {
@@ -50,4 +50,38 @@ describe('extractWords', () => {
 
     expect(extractWords("A\nADANA'LI\nİki Üç", 'tr', isWantedWord)).toEqual(["adana'lı", 'iki üç']);
   });
+});
+
+describe('isPlayableWord', () => {
+  test('accepts words of at least 2 letters', () => {
+    expect(['a', 'ab', 'a'.repeat(30)].map((word) => isPlayableWord(word))).toEqual([false, true, true]);
+  });
+
+  test('does not count diacritics as letters', () => {
+    expect(isPlayableWord('น้ำ')).toBe(true);
+    expect(isPlayableWord('ก้')).toBe(false);
+  });
+
+  test('accepts only letters and given characters', () => {
+    expect(isPlayableWord("п'ять")).toBe(false);
+    expect(isPlayableWord("п'ять", "'")).toBe(true);
+    expect(isPlayableWord('two words')).toBe(false);
+  });
+});
+
+test('isPlayableWord rejects characters that only look like letters', () => {
+  expect(isPlayableWord('µm')).toBe(false);
+});
+
+test('hasVowel accepts given syllabic consonants', () => {
+  expect(['krk', 'km', 'крв'].map((word) => hasVowel(word, 'rр'))).toEqual([true, false, true]);
+});
+
+test('hasVowel recognizes letters with diacritics', () => {
+  expect(['km', 'ór', 'øl', 'yt'].map((word) => hasVowel(word))).toEqual([false, true, true, true]);
+});
+
+test('isRomanNumeral does not match words', () => {
+  expect(['ii', 'xiv', 'xxi'].map(isRomanNumeral)).toEqual([true, true, true]);
+  expect(['mi', 'vi', 'xi'].map(isRomanNumeral)).toEqual([false, false, false]);
 });
