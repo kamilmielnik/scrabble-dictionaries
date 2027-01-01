@@ -22,4 +22,5 @@ module.exports = {
   swedish: 'sv',
   thai: 'th',
   turkish: 'tr',
+  ukrainian: 'uk',
 };

@@ -92,6 +92,7 @@
 | [Thai](thai) | Royal Institute Dictionary | [`royal-institute.txt`](thai/royal-institute.txt) | 37,569 | [PyThaiNLP/pythainlp](https://github.com/PyThaiNLP/pythainlp) |
 | [Turkish](turkish) | Kelimelik | [`kelimelik.txt`](turkish/kelimelik.txt) | 64,374 | email |
 | | Türk Dil Kurumu | [`tla.txt`](turkish/tla.txt) | 384,646 | [kkrypt0nn/wordlists](https://github.com/kkrypt0nn/wordlists) |
+| [Ukrainian](ukrainian) | VESUM | [`vesum.txt`](ukrainian/vesum.txt) | 3,389,377 | [brown-uk/dict_uk](https://github.com/brown-uk/dict_uk) |
 
 ## Format
 
@@ -106,7 +107,7 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
   - spaces, dots and diacritics in [Persian](persian), which has multi-word expressions and abbreviations
   - zero-width non-joiners in the [Persian](persian) `moteradef-motezad.txt`, which has compounds written with them
   - apostrophes in the [Turkish](turkish) `tla.txt`, which has inflected proper nouns
-  - apostrophes in [Lojban](lojban), where they are letters
+  - apostrophes in [Lojban](lojban) and [Ukrainian](ukrainian), where they are letters
   - combining marks in [Thai](thai), e.g. vowel signs
 
 `bun run check` validates every dictionary against these rules, except for the last one. It also checks that the table above has the correct word counts.
@@ -117,7 +118,7 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 
 Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Dutch, German, Icelandic, Persian, Polish, Portuguese, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
 
-Some sources are compressed, so the script needs `xz` to be installed.
+Some sources are compressed, so the script needs `bzip2` and `xz` to be installed.
 
 The [Update](.github/workflows/update.yml) workflow runs the script on the first day of every month and opens a pull request if anything changed. If some dictionaries cannot be updated, the other ones still are, but the run is marked as failed and lists what went wrong.
 
