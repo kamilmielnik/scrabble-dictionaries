@@ -38,6 +38,7 @@ module.exports = {
   'japanese-hiragana': 'ja',
   'japanese-romaji': 'en',
   klingon: 'en',
+  latin: 'en',
   lojban: 'en',
   navi: 'en',
   norwegian: 'nb',
