@@ -7,6 +7,7 @@ module.exports = {
   armenian: 'hy',
   bambara: 'en',
   basque: 'es',
+  bicolano: 'en',
   catalan: 'ca',
   danish: 'da',
   dutch: 'nl',
