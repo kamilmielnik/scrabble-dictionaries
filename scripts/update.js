@@ -55,6 +55,7 @@ const portuguese = require('./portuguese');
 const romanian = require('./romanian');
 const russian = require('./russian');
 const scottishGaelic = require('./scottish-gaelic');
+const serbian = require('./serbian');
 const spanish = require('./spanish');
 const swedish = require('./swedish');
 const thai = require('./thai');
@@ -119,6 +120,7 @@ const dictionaries = {
   ...romanian,
   ...russian,
   ...scottishGaelic,
+  ...serbian,
   ...spanish,
   ...swedish,
   ...thai,

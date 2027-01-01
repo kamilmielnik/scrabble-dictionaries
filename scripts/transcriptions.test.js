@@ -1,6 +1,7 @@
 const { describe, expect, test } = require('bun:test');
 const { toBopomofo } = require('./bopomofo');
 const { toRomaji } = require('./romaji');
+const { toCyrillic } = require('./serbian-cyrillic');
 
 describe('toBopomofo', () => {
   test('converts pinyin syllables', () => {
@@ -48,5 +49,24 @@ describe('toRomaji', () => {
 
   test('returns undefined for words that cannot be romanized', () => {
     expect(['あっ', 'ーあ', 'abc'].map(toRomaji)).toEqual([undefined, undefined, undefined]);
+  });
+});
+
+describe('toCyrillic', () => {
+  test('converts digraphs', () => {
+    expect(['ljubav', 'konj', 'džep', 'odžak'].map(toCyrillic)).toEqual(['љубав', 'коњ', 'џеп', 'оџак']);
+  });
+
+  test('does not convert letters that only look like digraphs', () => {
+    expect(['injekcija', 'izvanjezični', 'konjugacija', 'nadživeti'].map(toCyrillic)).toEqual([
+      'инјекција',
+      'изванјезични',
+      'конјугација',
+      'надживети',
+    ]);
+  });
+
+  test('returns undefined for words with foreign letters', () => {
+    expect(toCyrillic('show')).toBeUndefined();
   });
 });
