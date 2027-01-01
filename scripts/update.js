@@ -1,3 +1,4 @@
+const { fork } = require('child_process');
 const catalan = require('./catalan');
 const danish = require('./danish');
 const dutch = require('./dutch');
@@ -58,18 +59,23 @@ const dictionaries = {
   ...zhuyin,
 };
 
-run();
+const [, , selectedDictionary] = process.argv;
+
+if (selectedDictionary) {
+  updateDictionary(selectedDictionary);
+} else {
+  updateAllDictionaries();
+}
 
 // A dictionary that cannot be updated does not prevent the other ones from being updated.
-async function run() {
+async function updateAllDictionaries() {
   const failures = [];
 
-  for (const [dictionary, update] of Object.entries(dictionaries)) {
-    try {
-      await update(dictionary);
-    } catch (error) {
-      console.error(error);
-      failures.push(`FAIL  ${dictionary}: ${error.message}`);
+  for (const dictionary of Object.keys(dictionaries)) {
+    const reason = await updateInNewProcess(dictionary);
+
+    if (reason) {
+      failures.push(`FAIL  ${dictionary}: ${reason}`);
     }
   }
 
@@ -77,5 +83,32 @@ async function run() {
     console.log(`\nCannot update ${failures.length} of ${Object.keys(dictionaries).length} dictionaries:`);
     console.log(failures.join('\n'));
     process.exitCode = 1;
+  }
+}
+
+// Some dictionaries need several gigabytes of memory, which is released only when the process ends.
+// Returns the reason of the failure, if there was one.
+function updateInNewProcess(dictionary) {
+  return new Promise((resolve) => {
+    let reason;
+    const child = fork(__filename, [dictionary]);
+
+    child.on('message', (message) => {
+      reason = message;
+    });
+    child.on('error', (error) => resolve(error.message));
+    child.on('close', (code, signal) => {
+      resolve(code === 0 ? undefined : (reason ?? `the process ended with ${signal ?? `exit code ${code}`}`));
+    });
+  });
+}
+
+async function updateDictionary(dictionary) {
+  try {
+    await dictionaries[dictionary](dictionary);
+  } catch (error) {
+    console.error(error);
+    process.exitCode = 1;
+    process.send?.(error.message);
   }
 }
