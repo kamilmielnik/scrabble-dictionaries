@@ -98,6 +98,7 @@
 | [Turkish](turkish) | Kelimelik | [`kelimelik.txt`](turkish/kelimelik.txt) | 64,374 | email |
 | | Türk Dil Kurumu | [`tla.txt`](turkish/tla.txt) | 384,646 | [kkrypt0nn/wordlists](https://github.com/kkrypt0nn/wordlists) |
 | [Ukrainian](ukrainian) | VESUM | [`vesum.txt`](ukrainian/vesum.txt) | 3,389,377 | [brown-uk/dict_uk](https://github.com/brown-uk/dict_uk) |
+| [Zhuyin](zhuyin) | CC-CEDICT | [`cc-cedict.txt`](zhuyin/cc-cedict.txt) | 71,222 | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) |
 
 ## Format
 
@@ -121,7 +122,7 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
 
 `bun run update` downloads every dictionary except Kelimelik from its source, normalizes it and updates its word count in the table above. Kelimelik was received by email and has to be updated manually.
 
-Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Dutch, German, Icelandic, Japanese, Persian, Pinyin, Polish, Portuguese, Romanian and Spanish FISE-2 dictionaries are downloaded in their latest version.
+Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Dutch, German, Icelandic, Japanese, Persian, Pinyin, Polish, Portuguese, Romanian, Spanish FISE-2 and Zhuyin dictionaries are downloaded in their latest version.
 
 Some sources are compressed, so the script needs `bzip2`, `gzip` and `xz` to be installed.
 

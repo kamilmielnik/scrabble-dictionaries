@@ -25,6 +25,7 @@ const swedish = require('./swedish');
 const thai = require('./thai');
 const turkish = require('./turkish');
 const ukrainian = require('./ukrainian');
+const zhuyin = require('./zhuyin');
 
 const dictionaries = {
   ...catalan,
@@ -54,6 +55,7 @@ const dictionaries = {
   ...thai,
   ...turkish,
   ...ukrainian,
+  ...zhuyin,
 };
 
 run();
