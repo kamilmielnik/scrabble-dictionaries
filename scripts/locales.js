@@ -5,6 +5,7 @@ module.exports = {
   'anglo-saxon': 'en',
   arabic: 'ar',
   armenian: 'hy',
+  bambara: 'en',
   catalan: 'ca',
   danish: 'da',
   dutch: 'nl',
