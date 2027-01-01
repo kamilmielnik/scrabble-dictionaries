@@ -17,6 +17,7 @@ module.exports = {
   danish: 'da',
   dutch: 'nl',
   english: 'en',
+  esperanto: 'eo',
   estonian: 'et',
   finnish: 'fi',
   french: 'fr',
