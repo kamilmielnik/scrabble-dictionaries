@@ -4,6 +4,7 @@ const os = require('os');
 const path = require('path');
 const { text } = require('stream/consumers');
 const { pipeline } = require('stream/promises');
+const { setTimeout: sleep } = require('timers/promises');
 const unzipper = require('unzipper');
 const locales = require('./locales');
 const { updateWordCount } = require('./readme');
@@ -11,7 +12,11 @@ const { extractWords } = require('./words');
 
 const ROOT = path.join(__dirname, '..');
 const MAX_WORD_COUNT_DROP = 0.95;
-const DOWNLOAD_TIMEOUT = 60_000;
+const DOWNLOAD_TIMEOUT = 900_000;
+// Servers that stop responding are not worth waiting for the whole timeout.
+const INACTIVITY_TIMEOUT = 30_000;
+const MAX_DOWNLOAD_ATTEMPTS = 3;
+const RETRY_DELAY = 5_000;
 
 module.exports = {
   getText,
@@ -69,16 +74,45 @@ async function downloadFile(url, filename) {
   await download(url, (response) => pipeline(response, fs.createWriteStream(filename)));
 }
 
+// Large downloads are sometimes interrupted by the server.
 async function download(url, readResponse) {
+  for (let attempt = 1; ; ++attempt) {
+    try {
+      return await tryDownload(url, readResponse);
+    } catch (error) {
+      if (attempt === MAX_DOWNLOAD_ATTEMPTS) {
+        throw error;
+      }
+
+      console.log(`${error.message}, trying again`);
+      await sleep(RETRY_DELAY);
+    }
+  }
+}
+
+async function tryDownload(url, readResponse) {
   console.log(`Downloading ${url}`);
-  const signal = AbortSignal.timeout(DOWNLOAD_TIMEOUT);
+  const inactivity = new AbortController();
+  const timer = setTimeout(() => inactivity.abort(), INACTIVITY_TIMEOUT);
+  const signal = AbortSignal.any([inactivity.signal, AbortSignal.timeout(DOWNLOAD_TIMEOUT)]);
 
   try {
-    return await readResponse(await get(url, signal));
+    const response = await get(url, signal);
+    response.on('data', () => timer.refresh());
+    return await readResponse(response);
   } catch (error) {
-    const reason = signal.aborted ? `timed out after ${DOWNLOAD_TIMEOUT / 1000} seconds` : error.message;
-    throw new Error(`Cannot download ${url}: ${reason}`, { cause: error });
+    throw new Error(`Cannot download ${url}: ${getFailureReason(error, signal, inactivity.signal)}`, { cause: error });
+  } finally {
+    clearTimeout(timer);
   }
+}
+
+function getFailureReason(error, signal, inactivitySignal) {
+  if (inactivitySignal.aborted) {
+    return `no response for ${INACTIVITY_TIMEOUT / 1000} seconds`;
+  }
+
+  return signal.aborted ? `timed out after ${DOWNLOAD_TIMEOUT / 1000} seconds` : error.message;
 }
 
 function get(url, signal) {
