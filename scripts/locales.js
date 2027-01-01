@@ -65,6 +65,7 @@ module.exports = {
   tagalog: 'fil',
   tamil: 'ta',
   thai: 'th',
+  tswana: 'tn',
   turkish: 'tr',
   ukrainian: 'uk',
   zhuyin: 'zh',
