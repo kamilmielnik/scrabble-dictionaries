@@ -112,6 +112,7 @@
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | | Synonyms and antonyms dictionary headwords | [`moteradef-motezad.txt`](persian/moteradef-motezad.txt) | 19,759 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | [Pinyin](pinyin) | CC-CEDICT | [`cc-cedict.txt`](pinyin/cc-cedict.txt) | 71,313 | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) |
+| | CC-CEDICT and phrases | [`cc-cedict-phrases.txt`](pinyin/cc-cedict-phrases.txt) | 176,608 | [phrase-pinyin-data](https://github.com/mozillazg/phrase-pinyin-data) |
 | [Polish](polish) | SJP.PL | [`sjp.txt`](polish/sjp.txt) | 3,266,731 | [sjp.pl](https://sjp.pl/sl/growy/) |
 | [Portuguese](portuguese) | Projecto Natura | [`natura.txt`](portuguese/natura.txt) | 410,010 | [natura.di.uminho.pt](https://natura.di.uminho.pt/download/sources/Dictionaries/wordlists/) |
 | [Romanian](romanian) | LOC 6.0 | [`loc-6.0.txt`](romanian/loc-6.0.txt) | 706,463 | [dexonline.ro](https://dexonline.ro/scrabble) |
