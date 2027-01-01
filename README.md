@@ -90,6 +90,7 @@
 | [Icelandic](icelandic) | Netskrafl | [`netskrafl.txt`](icelandic/netskrafl.txt) | 2,755,916 | [mideind/Netskrafl](https://github.com/mideind/Netskrafl) |
 | [Igbo](igbo) | Igbo API and texts | [`igbo-api-texts.txt`](igbo/igbo-api-texts.txt) | 15,004 | [nkowaokwu/igbo_api](https://github.com/nkowaokwu/igbo_api) |
 | [Indonesian](indonesian) | KBBI | [`kbbi.txt`](indonesian/kbbi.txt) | 70,774 | [damzaky/kumpulan-kata-bahasa-indonesia-KBBI](https://github.com/damzaky/kumpulan-kata-bahasa-indonesia-KBBI) |
+| | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](indonesian/hunspell-wiktionary.txt) | 67,780 | [Kamus Pengecek Ejaan Bahasa Indonesia](https://addons.mozilla.org/firefox/addon/kamus-pengecek-ejaan-bahasa-in/) |
 | [IPA English](ipa-english) | ipa-dict | [`ipa-dict.txt`](ipa-english/ipa-dict.txt) | 79,226 | [open-dict-data/ipa-dict](https://github.com/open-dict-data/ipa-dict) |
 | [Italian](italian) | ZINGA | [`zinga.txt`](italian/zinga.txt) | 661,563 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [Japanese Hiragana](japanese-hiragana) | JMdict | [`jmdict.txt`](japanese-hiragana/jmdict.txt) | 193,906 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) |
