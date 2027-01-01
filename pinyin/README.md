@@ -1,0 +1,8 @@
+# Pinyin
+
+## CC-CEDICT
+
+Words from [CC-CEDICT](https://cc-cedict.org), a Chinese-English dictionary, written in [pinyin](https://en.wikipedia.org/wiki/Pinyin) without tones and spaces. "Ü" is written as "v", like on the tiles. Proper nouns are left out. Only words of at least 2 letters are included.
+
+- Download: [`cc-cedict.txt`](cc-cedict.txt)
+- Source: https://www.mdbg.net/chinese/dictionary?page=cc-cedict

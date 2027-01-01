@@ -1,5 +1,26 @@
 const { describe, expect, test } = require('bun:test');
+const { toBopomofo } = require('./bopomofo');
 const { toRomaji } = require('./romaji');
+
+describe('toBopomofo', () => {
+  test('converts pinyin syllables', () => {
+    expect(['zhong', 'xue', 'shi', 'er', 'yuan', 'lüe', 'jiong', 'wo', 'yo'].map(toBopomofo)).toEqual([
+      'ㄓㄨㄥ',
+      'ㄒㄩㄝ',
+      'ㄕ',
+      'ㄦ',
+      'ㄩㄢ',
+      'ㄌㄩㄝ',
+      'ㄐㄩㄥ',
+      'ㄨㄛ',
+      'ㄧㄛ',
+    ]);
+  });
+
+  test('returns undefined for anything else', () => {
+    expect(['', 'xx', 'hng', '·'].map(toBopomofo)).toEqual([undefined, undefined, undefined, undefined]);
+  });
+});
 
 describe('toRomaji', () => {
   test('converts hiragana', () => {
