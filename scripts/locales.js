@@ -69,5 +69,6 @@ module.exports = {
   turkish: 'tr',
   tuvan: 'ru',
   ukrainian: 'uk',
+  vietnamese: 'vi',
   zhuyin: 'zh',
 };
