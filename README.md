@@ -27,6 +27,7 @@
 | [Arabic](arabic) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](arabic/hunspell-wiktionary.txt) | 507,032 | [LibreOffice/dictionaries](https://github.com/LibreOffice/dictionaries/tree/master/ar) |
 | [Armenian](armenian) | UniMorph, Hunspell and Wiktionary | [`unimorph-hunspell-wiktionary.txt`](armenian/unimorph-hunspell-wiktionary.txt) | 3,719,634 | [unimorph/hye](https://github.com/unimorph/hye) |
 | [Bambara](bambara) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](bambara/hunspell-wiktionary.txt) | 72,927 | [Bambara/Bamanakan](https://addons.mozilla.org/firefox/addon/bambarabamanakan/) |
+| [Basque](basque) | Xuxen and Wiktionary | [`xuxen-wiktionary.txt`](basque/xuxen-wiktionary.txt) | 3,727,819 | [wooorm/dictionaries](https://github.com/wooorm/dictionaries) |
 | [Catalan](catalan) | DISC | [`disc.txt`](catalan/disc.txt) | 645,491 | [jmontane/disc](https://github.com/jmontane/disc) |
 | [Danish](danish) | COR | [`cor.txt`](danish/cor.txt) | 387,823 | [ordregister.dk](https://ordregister.dk) |
 | [Dutch](dutch) | OpenTaal | [`opentaal.txt`](dutch/opentaal.txt) | 349,316 | [OpenTaal/opentaal-wordlist](https://github.com/OpenTaal/opentaal-wordlist) |
