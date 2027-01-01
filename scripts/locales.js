@@ -70,5 +70,6 @@ module.exports = {
   tuvan: 'ru',
   ukrainian: 'uk',
   vietnamese: 'vi',
+  volapuk: 'de',
   zhuyin: 'zh',
 };

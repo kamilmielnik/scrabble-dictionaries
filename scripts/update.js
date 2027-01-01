@@ -68,6 +68,7 @@ const turkish = require('./turkish');
 const tuvan = require('./tuvan');
 const ukrainian = require('./ukrainian');
 const vietnamese = require('./vietnamese');
+const volapuk = require('./volapuk');
 const zhuyin = require('./zhuyin');
 
 const dictionaries = {
@@ -140,6 +141,7 @@ const dictionaries = {
   ...tuvan,
   ...ukrainian,
   ...vietnamese,
+  ...volapuk,
   ...zhuyin,
 };
 
