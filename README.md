@@ -107,6 +107,7 @@
 | [Māori](maori) | Te Papakupu Māori and Williams | [`papakupu-williams.txt`](maori/papakupu-williams.txt) | 24,447 | [Te Papakupu Māori](https://addons.mozilla.org/firefox/addon/te-papakupu-māori/) |
 | [Na'vi](navi) | Fwew | [`fwew.txt`](navi/fwew.txt) | 17,896 | [tirea/fwew](https://github.com/tirea/fwew) |
 | [Norwegian](norwegian) | NSF-ordlista 2026 (Bokmål) | [`nsf2026.txt`](norwegian/nsf2026.txt) | 949,050 | [scrabbleforbundet.no](https://www2.scrabbleforbundet.no/?p=5578) |
+| [Occitan](occitan) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](occitan/hunspell-wiktionary.txt) | 1,019,907 | [wooorm/dictionaries](https://github.com/wooorm/dictionaries) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | | Synonyms and antonyms dictionary headwords | [`moteradef-motezad.txt`](persian/moteradef-motezad.txt) | 19,759 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | [Pinyin](pinyin) | CC-CEDICT | [`cc-cedict.txt`](pinyin/cc-cedict.txt) | 71,313 | [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) |

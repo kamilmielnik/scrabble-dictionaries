@@ -48,6 +48,7 @@ module.exports = {
   maori: 'en',
   navi: 'en',
   norwegian: 'nb',
+  occitan: 'fr',
   persian: 'fa',
   pinyin: 'en',
   polish: 'pl',
