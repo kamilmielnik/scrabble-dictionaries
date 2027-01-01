@@ -3,6 +3,7 @@ module.exports = {
   danish: 'da',
   dutch: 'nl',
   english: 'en',
+  estonian: 'et',
   french: 'fr',
   german: 'de',
   icelandic: 'is',
