@@ -165,16 +165,19 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
   - spaces, dots and diacritics in [Persian](persian), which has multi-word expressions and abbreviations
   - zero-width non-joiners in the [Persian](persian) `moteradef-motezad.txt`, which has compounds written with them
   - apostrophes in the [Turkish](turkish) `tla.txt`, which has inflected proper nouns
-  - apostrophes in [Lojban](lojban), [Na'vi](navi) and [Ukrainian](ukrainian), where they are letters
-  - combining marks in [Thai](thai), e.g. vowel signs
+  - apostrophes in [Breton](breton), [Hausa](hausa), [Lojban](lojban), [Na'vi](navi) and [Ukrainian](ukrainian), where they are letters or parts of letters
+  - combining marks in languages that need them, e.g. vowel signs in [Tamil](tamil) and [Thai](thai)
+  - private use characters in [Klingon](klingon), which is written in its own script
 
 `bun run check` validates every dictionary against these rules, except for the last one. It also checks that the table above has the correct word counts.
+
+Some languages have no official dictionary for word games that is available to download. Their dictionaries come from spell checkers, lexicons and Wiktionary instead, so they may have words that are not valid in the game, and lack ones that are. The README file of each language describes what its dictionaries are made of.
 
 ## Updating
 
 `bun run update` downloads every dictionary except Kelimelik from its source, normalizes it and updates its word count in the table above. Kelimelik was received by email and has to be updated manually.
 
-Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Dutch, German, Icelandic, Japanese, Persian, Pinyin, Polish, Portuguese, Romanian, Spanish FISE-2 and Zhuyin dictionaries are downloaded in their latest version.
+Fixed editions, such as TWL06 or ODS8, are downloaded from a fixed version of their source. The Catalan, Dutch, German, Icelandic, Japanese, Persian, Pinyin, Polish, Portuguese Projecto Natura, Romanian, Spanish FISE-2 and Zhuyin dictionaries, and the ones from Wiktionary, are downloaded in their latest version.
 
 Some sources are compressed, so the script needs `bzip2`, `gzip` and `xz` to be installed.
 
