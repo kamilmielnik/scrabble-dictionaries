@@ -16,6 +16,7 @@ module.exports = {
   'japanese-hiragana': 'ja',
   'japanese-romaji': 'en',
   lojban: 'en',
+  navi: 'en',
   norwegian: 'nb',
   persian: 'fa',
   polish: 'pl',

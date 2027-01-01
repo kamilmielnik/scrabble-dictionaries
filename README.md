@@ -74,6 +74,7 @@
 | [Japanese Hiragana](japanese-hiragana) | JMdict | [`jmdict.txt`](japanese-hiragana/jmdict.txt) | 193,906 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) |
 | [Japanese Romaji](japanese-romaji) | JMdict | [`jmdict.txt`](japanese-romaji/jmdict.txt) | 193,279 | [JMdict](https://www.edrdg.org/jmdict/j_jmdict.html) |
 | [Lojban](lojban) | jbovlaste | [`jbovlaste.txt`](lojban/jbovlaste.txt) | 23,250 | [La-Lojban/sutysisku](https://github.com/La-Lojban/sutysisku) |
+| [Na'vi](navi) | Fwew | [`fwew.txt`](navi/fwew.txt) | 17,896 | [tirea/fwew](https://github.com/tirea/fwew) |
 | [Norwegian](norwegian) | NSF-ordlista 2026 (Bokmål) | [`nsf2026.txt`](norwegian/nsf2026.txt) | 949,050 | [scrabbleforbundet.no](https://www2.scrabbleforbundet.no/?p=5578) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
 | | Synonyms and antonyms dictionary headwords | [`moteradef-motezad.txt`](persian/moteradef-motezad.txt) | 19,759 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
@@ -110,7 +111,7 @@ Every dictionary is a plain [UTF-8](https://en.wikipedia.org/wiki/UTF-8) text fi
   - spaces, dots and diacritics in [Persian](persian), which has multi-word expressions and abbreviations
   - zero-width non-joiners in the [Persian](persian) `moteradef-motezad.txt`, which has compounds written with them
   - apostrophes in the [Turkish](turkish) `tla.txt`, which has inflected proper nouns
-  - apostrophes in [Lojban](lojban) and [Ukrainian](ukrainian), where they are letters
+  - apostrophes in [Lojban](lojban), [Na'vi](navi) and [Ukrainian](ukrainian), where they are letters
   - combining marks in [Thai](thai), e.g. vowel signs
 
 `bun run check` validates every dictionary against these rules, except for the last one. It also checks that the table above has the correct word counts.
