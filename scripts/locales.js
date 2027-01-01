@@ -63,6 +63,7 @@ module.exports = {
   spanish: 'es',
   swedish: 'sv',
   tagalog: 'fil',
+  tamil: 'ta',
   thai: 'th',
   turkish: 'tr',
   ukrainian: 'uk',
