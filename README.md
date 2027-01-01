@@ -32,6 +32,7 @@
 | [Breton](breton) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](breton/hunspell-wiktionary.txt) | 985,673 | [wooorm/dictionaries](https://github.com/wooorm/dictionaries) |
 | [Bulgarian](bulgarian) | Hunspell and Wiktionary | [`hunspell-wiktionary.txt`](bulgarian/hunspell-wiktionary.txt) | 926,659 | [wooorm/dictionaries](https://github.com/wooorm/dictionaries) |
 | [Catalan](catalan) | DISC | [`disc.txt`](catalan/disc.txt) | 645,491 | [jmontane/disc](https://github.com/jmontane/disc) |
+| [Cornish](cornish) | Wiktionary and Gerlyver Kernewek | [`wiktionary-gerlyver.txt`](cornish/wiktionary-gerlyver.txt) | 48,866 | [kaikki.org](https://kaikki.org/dictionary/) |
 | [Danish](danish) | COR | [`cor.txt`](danish/cor.txt) | 387,823 | [ordregister.dk](https://ordregister.dk) |
 | [Dutch](dutch) | OpenTaal | [`opentaal.txt`](dutch/opentaal.txt) | 349,316 | [OpenTaal/opentaal-wordlist](https://github.com/OpenTaal/opentaal-wordlist) |
 | [English](english) | Collins Scrabble Words 2024 (CSW24) | [`csw24.txt`](english/csw24.txt) | 280,887 | [kord/scrabble-lookup](https://github.com/kord/scrabble-lookup) |

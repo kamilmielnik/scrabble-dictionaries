@@ -11,6 +11,7 @@ module.exports = {
   breton: 'br',
   bulgarian: 'bg',
   catalan: 'ca',
+  cornish: 'en',
   danish: 'da',
   dutch: 'nl',
   english: 'en',
