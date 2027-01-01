@@ -26,6 +26,7 @@ module.exports = {
   german: 'de',
   greek: 'el',
   'haitian-creole': 'fr',
+  hausa: 'ha',
   icelandic: 'is',
   indonesian: 'id',
   'ipa-english': 'en',
