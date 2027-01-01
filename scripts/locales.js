@@ -8,6 +8,7 @@ module.exports = {
   french: 'fr',
   german: 'de',
   icelandic: 'is',
+  indonesian: 'id',
   italian: 'it',
   norwegian: 'nb',
   persian: 'fa',

@@ -68,6 +68,7 @@
 | [German](german) | German wordlist used by Tanglet | [`german.txt`](german/german.txt) | 675,767 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
 | | German wordlist used by Tanglet, original spelling | [`german-original-spelling.txt`](german/german-original-spelling.txt) | 675,992 | [hippler/german-wordlist](https://github.com/hippler/german-wordlist) |
 | [Icelandic](icelandic) | Netskrafl | [`netskrafl.txt`](icelandic/netskrafl.txt) | 2,755,916 | [mideind/Netskrafl](https://github.com/mideind/Netskrafl) |
+| [Indonesian](indonesian) | KBBI | [`kbbi.txt`](indonesian/kbbi.txt) | 70,774 | [damzaky/kumpulan-kata-bahasa-indonesia-KBBI](https://github.com/damzaky/kumpulan-kata-bahasa-indonesia-KBBI) |
 | [Italian](italian) | ZINGA | [`zinga.txt`](italian/zinga.txt) | 661,563 | [scrabblewords/scrabblewords](https://github.com/scrabblewords/scrabblewords) |
 | [Norwegian](norwegian) | NSF-ordlista 2026 (Bokmål) | [`nsf2026.txt`](norwegian/nsf2026.txt) | 949,050 | [scrabbleforbundet.no](https://www2.scrabbleforbundet.no/?p=5578) |
 | [Persian](persian) | Moein dictionary headwords | [`persian.txt`](persian/persian.txt) | 32,806 | [MansourM/persian-to-persian-dictionary](https://github.com/MansourM/persian-to-persian-dictionary) |
