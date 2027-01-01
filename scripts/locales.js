@@ -39,6 +39,7 @@ module.exports = {
   'japanese-romaji': 'en',
   klingon: 'en',
   latin: 'en',
+  latvian: 'lv',
   lojban: 'en',
   navi: 'en',
   norwegian: 'nb',
