@@ -3293,6 +3293,7 @@ amadokoro
 amadori
 amae
 amaebi
+amaegoe
 amaejouzu
 amaekakaru
 amaekko
@@ -9902,6 +9903,10 @@ bataaken
 bataakuriimu
 bataamiruku
 bataanaifu
+bataanatto
+bataanattokabocha
+bataanattsu
+bataanattsukabocha
 bataani
 bataanshinokoushin
 bataaoiru
@@ -10932,7 +10937,6 @@ besutosanjuuni
 besutoseraa
 besutoshotto
 besutotaimu
-besutotaipu
 besutoten
 besutowan
 beta
@@ -18241,6 +18245,7 @@ choi
 choichoi
 choimuzu
 choinomi
+choiota
 choisu
 choito
 choiwaru
@@ -25573,7 +25578,6 @@ dokuritsusengensho
 dokuritsusensou
 dokuritsushi
 dokuritsushin
-dokuritsushitagengo
 dokuritsutou
 dokuritsuundou
 dokuritsuyutiritipuroguramu
@@ -27143,7 +27147,6 @@ doushosei
 doushotekishubunka
 doushou
 doushouimu
-doushoushazou
 doushouten
 doushu
 doushudoubun
@@ -27166,6 +27169,7 @@ dousoubunjokyo
 dousoudenatsu
 dousoukai
 dousousei
+dousoushazou
 dousui
 dousuikan
 dousurukotomodekinai
@@ -34953,6 +34957,7 @@ fusokubun
 fusokudeeta
 fusokufuri
 fusokugachi
+fusokugaku
 fusokunojitai
 fusokuoiu
 fusokuooginau
@@ -35944,6 +35949,7 @@ gabeejikorekuta
 gabei
 gabeinikisu
 gabeinikisuru
+gabekore
 gabi
 gabiaru
 gabigabi
@@ -43254,6 +43260,7 @@ haabesutaa
 haabesuto
 haabu
 haabubasu
+haabupakku
 haabusupaisu
 haabuti
 haabutii
@@ -53080,6 +53087,7 @@ hittsume
 hittsumeru
 hittsureru
 hittsuri
+hiuchi
 hiuchigane
 hiuchiishi
 hiun
@@ -71785,7 +71793,7 @@ kaizoe
 kaizoenin
 kaizoku
 kaizokuban
-kaizokuhansofutowea
+kaizokubansofutowea
 kaizokuhousou
 kaizokuki
 kaizokukoui
@@ -72849,7 +72857,6 @@ kakuriyo
 kakuro
 kakuron
 kakuru
-kakurumasakaoumu
 kakuryoku
 kakuryou
 kakuryoukaigi
@@ -73939,6 +73946,7 @@ kanejaku
 kanekanjou
 kanekasegi
 kanekashi
+kaneke
 kanekin
 kanekirinokogiri
 kanekui
@@ -76059,6 +76067,7 @@ karabori
 karaboshi
 karabukashi
 karabuki
+karabune
 karaburi
 karaburisanshin
 karaburo
@@ -90058,6 +90067,7 @@ koritsukan
 koritsumuen
 koritsunosugata
 koritsushi
+koritsushitagengo
 koritsushugi
 koritsutokuiten
 koriusu
@@ -94203,7 +94213,6 @@ kugaku
 kugakurikkou
 kugakusei
 kugane
-kugasen
 kugatachi
 kugatsu
 kuge
@@ -94452,6 +94461,7 @@ kukaiseki
 kukaku
 kukakugyogyou
 kukakuseiri
+kukakusen
 kukakuzu
 kukan
 kukankaisoku
@@ -96280,7 +96290,6 @@ kurumaokorogasu
 kurumaotomeru
 kurumaru
 kurumasakaoumu
-kurumasaoumu
 kurumashakai
 kurumatou
 kurumaya
@@ -99237,7 +99246,6 @@ kyuugai
 kyuugaikeiseifuzen
 kyuugaku
 kyuugakutodoke
-kyuugakuzai
 kyuugata
 kyuugeki
 kyuugen
@@ -99349,6 +99357,7 @@ kyuukakukei
 kyuukakukikan
 kyuukakushougai
 kyuukakuteika
+kyuukakuzai
 kyuukamura
 kyuukan
 kyuukana
@@ -107833,6 +107842,7 @@ mizutengeisha
 mizutoabura
 mizutokikatakuriko
 mizutonbo
+mizutooshi
 mizutoranoo
 mizutori
 mizutsugi
@@ -111939,6 +111949,7 @@ nagashimangan
 nagashime
 nagashimebenihaze
 nagashimi
+nagashimiru
 nagashimono
 nagashimoto
 nagashinonotatakai
@@ -119354,6 +119365,7 @@ nui
 nuiage
 nuiageru
 nuiawaseru
+nuiawasu
 nuibari
 nuigurumi
 nuihaku
@@ -123007,6 +123019,7 @@ onzafuraikakikomi
 onzajobutoreeningu
 onzamaaku
 onzarokku
+onzo
 onzon
 onzou
 onzoueku
@@ -123657,6 +123670,7 @@ oonosuri
 oontoki
 oonusa
 oonyuudou
+oonzo
 oooba
 oooji
 oookami
@@ -133718,6 +133732,8 @@ rifuda
 rifujin
 rifuku
 rifukyuu
+rifurakushon
+rifurakushonmappingu
 rifure
 rifureemingu
 rifureen
@@ -142670,6 +142686,7 @@ sashinshitsu
 sashinshukushoujutsu
 sashinui
 sashinuki
+sashiofu
 sashioku
 sashiosae
 sashiosaehin
@@ -148023,6 +148040,7 @@ shabekurimanzai
 shabekuru
 shaberi
 shaberiau
+shaberihoudai
 shaberimakuru
 shaberu
 shaberukaa
@@ -157267,6 +157285,7 @@ shouniaisha
 shouniau
 shounibyou
 shounibyouin
+shounibyoutou
 shounigan
 shounika
 shounikai
@@ -157300,7 +157319,7 @@ shouninzuu
 shouninzuugakkyuu
 shouniseiai
 shouniseiaisha
-shounishiboubinshou
+shounishiboubenshou
 shounizensoku
 shounofue
 shounoii
@@ -160355,7 +160374,6 @@ somaru
 somatosutachin
 somatotoropin
 somatsu
-somatsunaosai
 somatsuniatsukau
 somatsunisuru
 some
@@ -182190,6 +182208,7 @@ ureshii
 ureshiihimei
 ureshinaki
 ureshinamida
+ureshisa
 ureshisou
 ureshon
 uresugiru
